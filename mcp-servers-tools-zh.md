@@ -10,7 +10,7 @@
 
 ### [superdesigndev/treg](https://github.com/superdesigndev/treg)
 
-- **⭐ 星标：** 11,293
+- **⭐ 星标：** 11,296
 - **语言：** Python
 - **描述：** OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn
 - **标签：** `MCP`, `Registry`, `Proxy`
@@ -22,7 +22,7 @@
 
 - **⭐ 星标：** 5,226
 - **语言：** TypeScript
-- **描述：** The first vision plugin for DeepSeek Harness, and the vision bridge for every text-only coding agent. Paste an image, get structured JSON evidence (OCR, layout, semantics). | 全网最强 DeepSeek Harness 外挂视觉插件，为 DeepSeek、GLM 等纯文本模型外挂视觉能力，粘贴图片即得结构化 JSON 证据（OCR、版面、语义）。
+- **描述：** The first vision plugin for DeepSeek Harness, and the vision bridge for every text-only coding agent. Paste an image, get structured JSON evidence (OCR, layout, semantics). | 全网最强 DeepSeek Harness 外挂视觉插件，�� DeepSeek、GLM 等纯文本模型外挂视觉能力，粘贴图片即得结构化 JSON 证据（OCR、版面、语义）。
 - **标签：** `vision`, `ocr`, `structured-output`
 - **推荐理由：** 将图片转为代理可用的结构化证据
 
@@ -62,7 +62,7 @@
 
 - **⭐ 星标：** 152
 - **语言：** TypeScript
-- **描述：** ��理 DeepSeek Harness 中工具与技能的暴露策略，支持按需检索与调用。Manage tool and skill exposure in DeepSeek Harness with on-demand discovery and invocation. 
+- **描述：** 管理 DeepSeek Harness 中工具与技能的暴露策略，支持按需检索与调用。Manage tool and skill exposure in DeepSeek Harness with on-demand discovery and invocation. 
 - **标签：** `mcp`, `tool-discovery`, `skills`
 - **推荐理由：** 管理 DSH 中工具与技能的动态暴露。
 
@@ -70,7 +70,7 @@
 
 ### [bruc3van/dsh-market-pro](https://github.com/bruc3van/dsh-market-pro)
 
-- **⭐ 星标：** 135
+- **⭐ 星标：** 137
 - **语言：** TypeScript
 - **描述：** DSH（DeepSeek Harness）AI 原生插件市场：30,000+ 核实插件、500 精选技能与 500 精选 MCP，内置 /market-pro AI 选型与安全审查。Agent-native DSH plugin market (plugins, skills & MCP) for DeepSeek Harness.
 - **标签：** `marketplace`, `mcp`, `safety`

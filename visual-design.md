@@ -10,7 +10,7 @@
 
 ### [tt-a1i/archify](https://github.com/tt-a1i/archify)
 
-- **⭐ Stars:** 114,022
+- **⭐ Stars:** 114,078
 - **Language:** JavaScript
 - **Description:** Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
 - **Tags:** `architecture`, `diagrams`, `code-analysis`
@@ -20,7 +20,7 @@
 
 ### [nexu-io/open-design](https://github.com/nexu-io/open-design)
 
-- **⭐ Stars:** 113,505
+- **⭐ Stars:** 113,531
 - **Language:** TypeScript
 - **Description:** The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
 - **Tags:** `design`, `prototyping`, `desktop`
@@ -30,7 +30,7 @@
 
 ### [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io)
 
-- **⭐ Stars:** 37,707
+- **⭐ Stars:** 37,710
 - **Language:** TypeScript
 - **Description:** Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.
 - **Tags:** `diagrams`, `drawio`, `mcp`
@@ -40,7 +40,7 @@
 
 ### [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
 
-- **⭐ Stars:** 36,891
+- **⭐ Stars:** 36,897
 - **Language:** JavaScript
 - **Description:** Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。
 - **Tags:** `image-generation`, `prompts`, `templates`
@@ -50,7 +50,7 @@
 
 ### [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design)
 
-- **⭐ Stars:** 32,828
+- **⭐ Stars:** 32,839
 - **Language:** HTML
 - **Description:** Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent
 - **Tags:** `design`, `prototypes`, `generative-design`
@@ -60,7 +60,7 @@
 
 ### [nexu-io/openmotion](https://github.com/nexu-io/openmotion)
 
-- **⭐ Stars:** 20,908
+- **⭐ Stars:** 20,937
 - **Language:** TypeScript
 - **Description:** The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.
 - **Tags:** `Video`, `Animation`, `Motion Graphics`
@@ -70,7 +70,7 @@
 
 ### [ZSeven-W/op-studio](https://github.com/ZSeven-W/op-studio)
 
-- **⭐ Stars:** 8,038
+- **⭐ Stars:** 8,053
 - **Language:** Rust
 - **Description:** OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.
 - **Tags:** `Design`, `3D`, `Prototyping`
@@ -80,7 +80,7 @@
 
 ### [sixtysevenlf/dsh-blender-plugin](https://github.com/sixtysevenlf/dsh-blender-plugin)
 
-- **⭐ Stars:** 2,611
+- **⭐ Stars:** 2,615
 - **Language:** Python
 - **Description:** DSH × Blender 直连插件 v3.0.6：15 个模型工具让 AI 驱动 GUI Blender（视口 / 自定义视角 / 无头 worker / 作业层 / 事务回滚 / 配方库），34 family / 228 op 契约层；npm 安装 + addon zip，GUI 优先、无头备用；dsh-TUI 选中 chip / @ 提及 / /blender，随包建模 skill，支持 WSL / Windows / macOS；已适配 MiniMax Code（stdio MCP + Skill）。
 - **Tags:** `blender`, `3d`, `automation`
@@ -90,7 +90,7 @@
 
 ### [Devin-AXIS/deepseek-design](https://github.com/Devin-AXIS/deepseek-design)
 
-- **⭐ Stars:** 2,350
+- **⭐ Stars:** 2,351
 - **Language:** HTML
 - **Description:** Independent native Design (including PPT) and Video plugins for DeepSeek Harness.
 - **Tags:** `design`, `presentation`, `video`
@@ -110,9 +110,9 @@
 
 ### [Akillll-DuoHe/fy-code-animation](https://github.com/Akillll-DuoHe/fy-code-animation)
 
-- **⭐ Stars:** 552
+- **⭐ Stars:** 553
 - **Language:** TypeScript
-- **Description:** 把中文文案、画风提示词和声音做成前后连贯的代码动画（Remotion / Canvas / HTML）的 DeepSeek Harness 技能。341 画风库检索、语义分镜、镜头转场、角色表��、四案音乐与音效、检查返修。
+- **Description:** 把中文文案、画风提示词和声音做成前后连贯的代码动画（Remotion / Canvas / HTML）的 DeepSeek Harness 技能。341 画风库检索、语义分镜、镜头转场、角色表演、四案音乐与音效、检查返修。
 - **Tags:** `animation`, `remotion`, `design`
 - **Why use it:** Creates polished code animations from scripts.
 
@@ -120,7 +120,7 @@
 
 ### [kingselyjoe/video-shotcraft-dsh](https://github.com/kingselyjoe/video-shotcraft-dsh)
 
-- **⭐ Stars:** 244
+- **⭐ Stars:** 245
 - **Language:** TypeScript
 - **Description:** 面向 DeepSeek Harness 的电影感产品视频 Agent Skill，包含 152 张镜头配方卡、Remotion 模板、代码组件和音频资产。
 - **Tags:** `video`, `motion-design`, `remotion`
@@ -140,7 +140,7 @@
 
 ### [kanghelyu/dsh-deepseek-flow](https://github.com/kanghelyu/dsh-deepseek-flow)
 
-- **⭐ Stars:** 115
+- **⭐ Stars:** 114
 - **Language:** JavaScript
 - **Description:** Visual Markdown workflow editor for DeepSeek Harness: Markdown-driven live execution, real DSF-* Skills, built-in RSI rewrites with version history, and live step tracking.
 - **Tags:** `visual-workflow`, `markdown`, `flow-editor`
