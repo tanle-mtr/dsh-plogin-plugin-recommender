@@ -21,6 +21,12 @@ const SEARCH_QUERIES = [
   "awesome-dsh-plugin",
 ];
 
+// 社区 issue 推荐的补充收录白名单：星数少、排不进关键词前 50，但经人工确认值得收录。
+// 在关键词全量搜索之外单独拉取合并，不会被每小时的全量重写覆盖。
+const EXTRA_REPOS = [
+  "hxlog/dsh-mcp-tools",
+];
+
 function makeRequest(path) {
   return new Promise((resolve, reject) => {
     const options = {
@@ -73,6 +79,26 @@ async function searchAll() {
       }
     } catch (e) {
       console.error(`Error searching "${query}":`, e.message);
+    }
+  }
+
+  for (const fullName of EXTRA_REPOS) {
+    try {
+      const repo = await makeRequest(`/repos/${fullName}`);
+      if (repo && repo.full_name && repo.description) {
+        seen.set(repo.full_name, {
+          name: repo.full_name,
+          desc: repo.description,
+          stars: repo.stargazers_count,
+          url: repo.html_url,
+          lang: repo.language || "Unknown",
+          topics: repo.topics || [],
+          owner: repo.owner.login,
+        });
+        console.log(`Extra repo included: ${repo.full_name}`);
+      }
+    } catch (e) {
+      console.error(`Error fetching extra repo "${fullName}":`, e.message);
     }
   }
 
