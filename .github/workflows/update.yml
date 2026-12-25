@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '0 * * * *'
   workflow_dispatch:
+    inputs:
+      force_ai:
+        description: 'Force re-categorize ALL plugins with Copilot AI (ignore existing cache)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -25,12 +30,14 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Install Copilot CLI
+        run: npm install -g @github/copilot
+
       - name: Categorize with AI
         run: node scripts/categorize.js
         env:
-          AI_API_KEY: ${{ secrets.AI_API_KEY }}
-          AI_API_URL: ${{ secrets.AI_API_URL }}
-          AI_MODEL: ${{ secrets.AI_MODEL }}
+          COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_PAT }}
+          FORCE_AI_REFRESH: ${{ github.event.inputs.force_ai }}
 
       - name: Update README
         run: node scripts/update-readme.js
