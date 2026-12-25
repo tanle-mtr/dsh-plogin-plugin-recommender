@@ -193,6 +193,23 @@ async function main() {
 
   const results = await categorizePlugins(repos);
 
+  // 人工核定的分类与推荐语覆盖：不受 AI 接口波动影响，每小时自动更新时保持稳定
+  const MANUAL_CATEGORY_OVERRIDES = {
+    "hxlog/dsh-mcp-tools": {
+      category: "MCP Servers & Tools",
+      recommendation: "MCP server manager with per-tool toggles",
+      recommendation_zh: "MCP 服务器管理与逐工具开关",
+    },
+  };
+  for (const item of results) {
+    const o = MANUAL_CATEGORY_OVERRIDES[item.name];
+    if (o) {
+      item.category = o.category;
+      if (o.recommendation) item.recommendation = o.recommendation;
+      if (o.recommendation_zh) item.recommendation_zh = o.recommendation_zh;
+    }
+  }
+
   fs.writeFileSync("categorized.json", JSON.stringify(results, null, 2));
   console.log(`Saved ${results.length} categorized plugins to categorized.json`);
 }
