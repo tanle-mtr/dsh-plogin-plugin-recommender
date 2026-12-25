@@ -32,7 +32,7 @@
   {
     "name": "deepseek-ai/deepseek-harness",
     "desc": "DeepSeek Harness: Everything is a Plugin.",
-    "stars": 300181,
+    "stars": 300183,
     "url": "https://github.com/deepseek-ai/deepseek-harness",
     "lang": "TypeScript",
     "topics": [
@@ -105,8 +105,8 @@
   },
   {
     "name": "Ebony-Vinyl/dsh-our-free-model",
-    "desc": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接���，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
-    "stars": 101762,
+    "desc": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接��，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
+    "stars": 101764,
     "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
     "lang": "JavaScript",
     "topics": [
@@ -196,7 +196,7 @@
   {
     "name": "ccch1mneyyy/dsh-Go",
     "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-    "stars": 76768,
+    "stars": 76777,
     "url": "https://github.com/ccch1mneyyy/dsh-Go",
     "lang": "Dart",
     "topics": [
@@ -497,7 +497,7 @@
   {
     "name": "yikart/AiToEarn",
     "desc": "Let's use AI to Earn!",
-    "stars": 31094,
+    "stars": 31096,
     "url": "https://github.com/yikart/AiToEarn",
     "lang": "TypeScript",
     "topics": [
@@ -677,7 +677,7 @@
   {
     "name": "kingcharleslzy-ai/dsh-purge",
     "desc": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
-    "stars": 21872,
+    "stars": 21873,
     "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
     "lang": "JavaScript",
     "topics": [
@@ -749,7 +749,7 @@
   {
     "name": "YishenTu/claudian",
     "desc": "An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.",
-    "stars": 16377,
+    "stars": 16378,
     "url": "https://github.com/YishenTu/claudian",
     "lang": "TypeScript",
     "topics": [
@@ -944,7 +944,7 @@
   {
     "name": "zhu1090093659/dsh-web",
     "desc": "DeepSeek Harness (DSH) Web 插件聚合生态 · 万物皆插件，通过创意工坊分发｜｜DeepSeek Harness (DSH) Web Plugin Aggregation Ecosystem · Everything is a plugin, distributed via the Creative Workshop",
-    "stars": 10897,
+    "stars": 10898,
     "url": "https://github.com/zhu1090093659/dsh-web",
     "lang": "TypeScript",
     "topics": [
@@ -1005,7 +1005,7 @@
   {
     "name": "DeadInternetStudios/100x-engineer-skill",
     "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-    "stars": 9824,
+    "stars": 9825,
     "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
     "lang": "JavaScript",
     "topics": [
@@ -1035,7 +1035,7 @@
   {
     "name": "ccch1mneyyy/dsh-TUI",
     "desc": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
-    "stars": 9524,
+    "stars": 9528,
     "url": "https://github.com/ccch1mneyyy/dsh-TUI",
     "lang": "TypeScript",
     "topics": [
@@ -1194,7 +1194,7 @@
   {
     "name": "mmparko/dsh-purge",
     "desc": "DeepSeek Harness 破甲 (mirror of YuJunZhiXue/dsh-purge) — 上游即将删库，此为本仓库全量镜像：含全部分支/73 个 tag/完整提交历史。原作者署名与二开要求见 README 署名章节。",
-    "stars": 7516,
+    "stars": 7515,
     "url": "https://github.com/mmparko/dsh-purge",
     "lang": "JavaScript",
     "topics": [
@@ -1250,7 +1250,7 @@
   {
     "name": "netease-youdao/LobsterAI",
     "desc": "Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.",
-    "stars": 6991,
+    "stars": 6992,
     "url": "https://github.com/netease-youdao/LobsterAI",
     "lang": "TypeScript",
     "topics": [
@@ -1273,7 +1273,7 @@
   },
   {
     "name": "vinvcn/mattpocock-skills-zh-CN",
-    "desc": "Matt Pocock skills 的简体中文本地化：人工审核��一次更新，定期同步上游，支持 Claude、Codex 和 DSH 插件。",
+    "desc": "Matt Pocock skills 的简体中文本地化：人工审核每一次更新，定期同步上游，支持 Claude、Codex 和 DSH 插件。",
     "stars": 6905,
     "url": "https://github.com/vinvcn/mattpocock-skills-zh-CN",
     "lang": "JavaScript",
@@ -1923,7 +1923,7 @@
   },
   {
     "name": "Awesome-AI-Pedia/Awesome-AI-Pedia",
-    "desc": "🔥🔥🔥AI skills大全 mcp ai知识库 Agent 全维度 AI 资源百科，DSH插件 收录大模型、智能 Agent、RAG 检索增强、多模态、MLOps、AI 应用工具、AI面试集、Vibe coding 大全、零基础学习路线，持续更新前沿 AI 开源项目，开发者一站式 AI 导航库",
+    "desc": "🔥🔥🔥AI skills大全 mcp ai知识库 Agent 全维度 AI 资源百科，DSH插件 收录大模型���智能 Agent、RAG 检索增强、多模态、MLOps、AI 应用工具、AI面试集、Vibe coding 大全、零基础学习路线，持续更新前沿 AI 开源项目，开发者一站式 AI 导航库",
     "stars": 828,
     "url": "https://github.com/Awesome-AI-Pedia/Awesome-AI-Pedia",
     "lang": "Python",
@@ -2195,7 +2195,7 @@
   },
   {
     "name": "Akillll-DuoHe/fy-code-animation",
-    "desc": "把中文文案、画风提示词和声音做成前后连贯的代码动画（Remotion / Canvas / HTML）的 DeepSeek Harness 技能。341 画风库检索、语义分镜、镜头转场、角色表演、四案音乐与音效、检查返修。",
+    "desc": "把中文文案、画风提示词和声音做成前后连贯的代码动画（Remotion / Canvas / HTML）的 DeepSeek Harness 技能。341 画风库检索、语义分镜、镜头转场、角色��演、四案音乐与音效、检查返修。",
     "stars": 552,
     "url": "https://github.com/Akillll-DuoHe/fy-code-animation",
     "lang": "TypeScript",
@@ -2745,7 +2745,7 @@
   },
   {
     "name": "Aik358/dsh-auto-memory",
-    "desc": "Proactive associative memory for DSH: system-prompt recall before the model speaks, three-layer auto-consolidation, skill crystallization, and Astra-style context management - handoff ledgers, PLAN whiteboard, water-level sensing. Local-first, model-agnostic, zero deps. 事件驱动的主动联想记忆+Astra 式上下文管理：自动唤回/自动沉淀/技能固化/交接账本与白板跨窗口续命/水位感知。",
+    "desc": "Proactive associative memory for DSH: system-prompt recall before the model speaks, three-layer auto-consolidation, skill crystallization, and Astra-style context management - handoff ledgers, PLAN whiteboard, water-level sensing. Local-first, model-agnostic, zero deps. 事件驱动的主动联想记忆+Astra 式上下文管理：���动唤回/自动沉淀/技能固化/交接账本与白板跨窗口续命/水位感知。",
     "stars": 220,
     "url": "https://github.com/Aik358/dsh-auto-memory",
     "lang": "JavaScript",
@@ -2904,7 +2904,7 @@
   },
   {
     "name": "wpsnote/wpsnote-skills",
-    "desc": "WPS 笔记官方 AI Agent Skills 生态库：提供 30+ 场景化 Skill，通过 wpsnote-cli 与 MCP Server 让 DeepSeek Harness、灵犀、WorkBuddy、Claude Code、Codex、Cursor 直��驱动你的笔记知识库（读写、搜索、导入、排版与学习）。",
+    "desc": "WPS 笔记官方 AI Agent Skills 生态库：提供 30+ 场景化 Skill，通过 wpsnote-cli 与 MCP Server 让 DeepSeek Harness、灵犀、WorkBuddy、Claude Code、Codex、Cursor 直接驱动你的笔记知识库（读写、搜索、导入、排版与学习）。",
     "stars": 195,
     "url": "https://github.com/wpsnote/wpsnote-skills",
     "lang": "Python",
@@ -3104,7 +3104,7 @@
   },
   {
     "name": "linhut/gongwen-skill",
-    "desc": "公文全流程处理工��——基于 GB/T 9704《党政机关公文格式》 国家标准，面向公文写作、企事业单位材料编制场景，支持 格式检查与修复、内容生成优化（Word 原生修订+批注/差异对比版）、模板生成、Markdown 转公文、版头版记页码注入、事实核验、风格增强 等完整能力。原生支持 DeepSeek Harness (DSH) 技能系统，打包为可被 AI Agent 直接调用的 Skill，完全自包含，克隆即用。",
+    "desc": "公文全流程处理工具——基于 GB/T 9704《党政机关公文格式》 国家标准，面向公文写作、企事业单位材料编制场景，支持 格式检查与修复、内容生成优化（Word 原生修订+批注/差异对比版）、模板生成、Markdown 转公文、版头版记页码注入、事实核验、风格增强 等完整能力。原生支持 DeepSeek Harness (DSH) 技能系统，打包为可被 AI Agent 直接调用的 Skill，完全自包含，克隆即用。",
     "stars": 143,
     "url": "https://github.com/linhut/gongwen-skill",
     "lang": "Python",
@@ -3631,7 +3631,7 @@
   },
   {
     "name": "dhicoc/dsh-chinese-traditional-wisdom-skill",
-    "desc": "中华传统智慧（玄枢）AI Agent 技能包的 DeepSeek Harness（dsh）Cordis 插件：八字/紫微/六爻/梅花/奇门/风水/五运六气/体质全融合，��地确定性引擎 + 可视化 Dashboard，一行 dsh plugin add 安装。",
+    "desc": "中华传统智慧（玄枢）AI Agent 技能包的 DeepSeek Harness（dsh）Cordis 插件：八字/紫微/六爻/梅花/奇门/风水/五运六气/体质全融合，本地确定性引擎 + 可视化 Dashboard，一行 dsh plugin add 安装。",
     "stars": 75,
     "url": "https://github.com/dhicoc/dsh-chinese-traditional-wisdom-skill",
     "lang": "TypeScript",
@@ -3986,7 +3986,7 @@
   },
   {
     "name": "HaoyanZhang123/dsh-plugin-control-your-development",
-    "desc": "Threadline（脉络）—— 通过交互式关系图与时间轴，直观呈现工作区文件之间的关联及其修改历史 | Threadline for DSH — Visualize workspace file relationships and modification history through interactive graphs and timelines.",
+    "desc": "Threadline（脉络）—— 通过交互式关系图与时间轴，直观呈现工作区文件之间的��联及其修改历史 | Threadline for DSH — Visualize workspace file relationships and modification history through interactive graphs and timelines.",
     "stars": 13,
     "url": "https://github.com/HaoyanZhang123/dsh-plugin-control-your-development",
     "lang": "TypeScript",

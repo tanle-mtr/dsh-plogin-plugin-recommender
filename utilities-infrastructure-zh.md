@@ -1,6 +1,6 @@
 # 实用工具与基础设施
 
-> 本分类共 27 个插件
+> 本分类共 42 个插件
 
 *由 AI 自动生成，每小时更新 · 来源：[DSH 插件推荐列表](README-zh.md)*
 
@@ -38,6 +38,16 @@
 
 ---
 
+### [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)
+
+- **⭐ 星标：** 27,113
+- **语言：** JavaScript
+- **描述：** A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表
+- **标签：** `directory`, `dsh`, `curated-list`
+- **推荐理由：** DSH 插件生态精选目录。
+
+---
+
 ### [nocobase/nocobase](https://github.com/nocobase/nocobase)
 
 - **⭐ 星标：** 25,386
@@ -50,7 +60,7 @@
 
 ### [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge)
 
-- **⭐ 星标：** 21,872
+- **⭐ 星标：** 21,873
 - **语言：** JavaScript
 - **描述：** dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。
 - **标签：** `Prompt Management`, `Backup`, `DSH`
@@ -60,7 +70,7 @@
 
 ### [mmparko/dsh-purge](https://github.com/mmparko/dsh-purge)
 
-- **⭐ 星标：** 7,516
+- **⭐ 星标：** 7,515
 - **语言：** JavaScript
 - **描述：** DeepSeek Harness 破甲 (mirror of YuJunZhiXue/dsh-purge) — 上游即将删库，此为本仓库全量镜像：含全部分支/73 个 tag/完整提交历史。原作者署名与二开要求见 README 署名章节。
 - **标签：** `Archive`, `Mirror`, `Prompt Security`
@@ -85,6 +95,26 @@
 - **描述：** DSH Plugin Radar — open-source ecosystem radar for DeepSeek Harness plugins: continuous discovery (21k+ candidates), k8s runtime validation (13k+ tests), 15-min snapshots; the catalog is a generated artifact — 开源 DSH 插件生态雷达：持续发现 2.1 万+ 候选、k8s 运行级实测 1.3 万+、15 分钟快照；插件目录为自动生成的产物
 - **标签：** `registry`, `validation`, `ecosystem`
 - **推荐理由：** 发现并验证 DSH 插件生态
+
+---
+
+### [0xsline/awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness)
+
+- **⭐ 星标：** 1,456
+- **语言：** Python
+- **描述：** DeepSeek Harness (DSH) ecosystem: curated plugins, tools, and infrastructure from dsh-external/hub and the public dsh-plugin topic.
+- **标签：** `directory`, `dsh`, `developer-tools`
+- **推荐理由：** 精选 DSH 工具与生态资源。
+
+---
+
+### [hashgraph-online/awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins)
+
+- **⭐ 星标：** 1,326
+- **语言：** Python
+- **描述：** A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCodek DSH, Kimi and More. https://hol.org/plugins
+- **标签：** `directory`, `ai-plugins`, `curated-list`
+- **推荐理由：** 跨平台 AI 插件精选目录。
 
 ---
 
@@ -115,6 +145,26 @@
 - **描述：** The most comprehensive DeepSeek Harness plugin market — refreshed daily, sourced across the Internet, reviewed before publishing.
 - **标签：** `marketplace`, `catalog`, `plugins`
 - **推荐理由：** 维护全面更新的插件目录
+
+---
+
+### [bruc3van/awesome-dsh-plugin-pro](https://github.com/bruc3van/awesome-dsh-plugin-pro)
+
+- **⭐ 星标：** 549
+- **语言：** JavaScript
+- **描述：** DSH（DeepSeek Harness）插件审核目录与订阅源：30,000+ 核实仓库、300 编辑精选，驱动 DSH Market Pro 市场与发现页。Reviewed DSH plugin market directory & Discover feed — topic-spam filtered, daily updated.
+- **标签：** `plugin-market`, `directory`, `dsh`
+- **推荐理由：** 经过审核的 DSH 插件市场。
+
+---
+
+### [Zhiyuan-Fan/Awesome-DeepSeek-Harness-Plugins](https://github.com/Zhiyuan-Fan/Awesome-DeepSeek-Harness-Plugins)
+
+- **⭐ 星标：** 539
+- **语言：** Unknown
+- **描述：** Curated DeepSeek Harness (DSH) plugins, extensions, tools, skills, clients, runtimes, integrations, and verified references — English and Chinese.
+- **标签：** `directory`, `bilingual`, `dsh`
+- **推荐理由：** 中英文 DSH 插件工具目录。
 
 ---
 
@@ -155,6 +205,16 @@
 - **描述：** 🐋 DeepSeek Harness 插件总目录 · The catalog of DSH plugins：1958 个仓库 / 1819 个真插件（Skills · MCP · Tools · UI · Orchestration），中英文搜索、分类筛选、STAR 排序 → leenkcool.github.io
 - **标签：** `catalog`, `directory`, `ecosystem`
 - **推荐理由：** 汇总 DSH 插件、技能、MCP 与界面
+
+---
+
+### [beancookie/awesome-dsh-plugin](https://github.com/beancookie/awesome-dsh-plugin)
+
+- **⭐ 星标：** 205
+- **语言：** HTML
+- **描述：** Awesome DeepSeek Harness (DSH) Plugin
+- **标签：** `directory`, `dsh`, `awesome-list`
+- **推荐理由：** DSH 插件精选公开列表。
 
 ---
 
@@ -258,6 +318,76 @@
 
 ---
 
+### [cccakeee/awesome-dsh-plugins](https://github.com/cccakeee/awesome-dsh-plugins)
+
+- **⭐ 星标：** 14
+- **语言：** Python
+- **描述：** A curated, evidence-led directory of DeepSeek Harness (DSH) plugins: verified loadable extensions, skills, and permission-aware installation guidance.
+- **标签：** `directory`, `verified`, `dsh`
+- **推荐理由：** 以证据筛选的 DSH 插件目录。
+
+---
+
+### [white0dew/awesome-dsh-plugins](https://github.com/white0dew/awesome-dsh-plugins)
+
+- **⭐ 星标：** 13
+- **语言：** TypeScript
+- **描述：** Awesome DSH Plugins: a public GitHub directory for DeepSeek Harness plugins, DSH plugins, install commands, and ecosystem discovery.
+- **标签：** `directory`, `nextjs`, `dsh`
+- **推荐理由：** DSH 插件发现型目录站点。
+
+---
+
+### [Herdeny/awesome-dsh-plugins-2027](https://github.com/Herdeny/awesome-dsh-plugins-2027)
+
+- **⭐ 星标：** 12
+- **语言：** Python
+- **描述：** Awesome DSH Plugins 2027 | DeepSeek Harness 插件、Skills、客户端与生态目录 · Curated plugins, skills, clients and tools with quality checks.
+- **标签：** `catalog`, `dsh`, `quality-check`
+- **推荐理由：** 经过质量筛查的 DSH 目录。
+
+---
+
+### [kingselyjoe/awesome-dsh-list](https://github.com/kingselyjoe/awesome-dsh-list)
+
+- **⭐ 星标：** 9
+- **语言：** Unknown
+- **描述：** 🐳 DeepSeek Harness（DSH）工具全量清单——GitHub topic:dsh-plugin 生态 1000+ 仓库按 star 排序。Awesome list for DeepSeek Harness tools.
+- **标签：** `directory`, `dsh`, `star-ranked`
+- **推荐理由：** 按星标排序的 DSH 工具清单。
+
+---
+
+### [DSH-APP/awesome-dsha-plugins](https://github.com/DSH-APP/awesome-dsha-plugins)
+
+- **⭐ 星标：** 8
+- **语言：** Unknown
+- **描述：** DSHA精选插件合集
+- **标签：** `catalog`, `dsha`, `plugins`
+- **推荐理由：** DSHA 精选插件合集。
+
+---
+
+### [jqueryscript/awesome-dsh-plugins](https://github.com/jqueryscript/awesome-dsh-plugins)
+
+- **⭐ 星标：** 6
+- **语言：** Unknown
+- **描述：** Verified, star-ranked community plugins for DeepSeek Harness (dsh).
+- **标签：** `verified`, `directory`, `dsh`
+- **推荐理由：** 经验证的星标 DSH 社区插件。
+
+---
+
+### [arkyu2077/awesome-dsh-plugin](https://github.com/arkyu2077/awesome-dsh-plugin)
+
+- **⭐ 星标：** 5
+- **语言：** Unknown
+- **描述：** 面向 DeepSeek Harness 用户的插件产品说明书与导航：按场景选插件，了解安装、权限、兼容性和风险
+- **标签：** `directory`, `compatibility`, `dsh`
+- **推荐理由：** 按场景分类的 DSH 插件导航。
+
+---
+
 ### [white-sand-grand/dsh-plugin-doctor](https://github.com/white-sand-grand/dsh-plugin-doctor)
 
 - **⭐ 星标：** 5
@@ -265,6 +395,26 @@
 - **描述：** 致力于解决各插件之间也与版本之间可能存在的冲突问题并提供解决方案
 - **标签：** `diagnostics`, `compatibility`, `conflicts`
 - **推荐理由：** 检测插件与版本冲突并提供修复
+
+---
+
+### [oslook/awesome-dsh-plugins](https://github.com/oslook/awesome-dsh-plugins)
+
+- **⭐ 星标：** 4
+- **语言：** Unknown
+- **描述：** Deekseek Harness Plugins
+- **标签：** `catalog`, `dsh-bundle`, `ecosystem`
+- **推荐理由：** DSH 插件与生态捆绑目录。
+
+---
+
+### [Wenston-dev/awesome-dsh-plugin](https://github.com/Wenston-dev/awesome-dsh-plugin)
+
+- **⭐ 星标：** 4
+- **语言：** Python
+- **描述：** Awesome dsh plugin list — automated DeepSeek Harness plugin directory. Daily GitHub Actions crawl of topic:dsh-plugin / topic:deepseek-harness, bilingual README + machine-readable JSON/CSV
+- **标签：** `directory`, `automation`, `dsh`
+- **推荐理由：** 自动更新的双语 DSH 插件目录。
 
 ---
 
