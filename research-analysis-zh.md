@@ -52,7 +52,7 @@
 
 - **⭐ 星标：** 252
 - **语言：** TypeScript
-- **描述：** 1000+ arXiv-verified 3DGS methods · 15 AI agent skills · MCP server (34 tools) · open ebook — the AI-native entry to 3D Gaussian Splatting research
+- **描述：** 1000+ arXiv-verified 3DGS methods · 15 AI agent skills · MCP server (34 tools) �� open ebook — the AI-native entry to 3D Gaussian Splatting research
 - **标签：** `gaussian-splatting`, `research`, `arxiv`
 - **推荐理由：** 三维高斯溅射方法研究工具包
 

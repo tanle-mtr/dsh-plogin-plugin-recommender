@@ -52,7 +52,7 @@
 
 - **⭐ Stars:** 252
 - **Language:** TypeScript
-- **Description:** 1000+ arXiv-verified 3DGS methods · 15 AI agent skills · MCP server (34 tools) · open ebook — the AI-native entry to 3D Gaussian Splatting research
+- **Description:** 1000+ arXiv-verified 3DGS methods · 15 AI agent skills · MCP server (34 tools) �� open ebook — the AI-native entry to 3D Gaussian Splatting research
 - **Tags:** `gaussian-splatting`, `research`, `arxiv`
 - **Why use it:** Research toolkit for 3D Gaussian Splatting methods.
 

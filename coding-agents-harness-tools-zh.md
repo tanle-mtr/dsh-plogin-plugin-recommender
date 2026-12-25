@@ -10,7 +10,7 @@
 
 ### [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
 
-- **⭐ 星标：** 300,183
+- **⭐ 星标：** 300,182
 - **语言：** TypeScript
 - **描述：** DeepSeek Harness: Everything is a Plugin.
 - **标签：** `harness`, `plugin-framework`, `agents`
@@ -20,7 +20,7 @@
 
 ### [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
 
-- **⭐ 星标：** 76,777
+- **⭐ 星标：** 76,779
 - **语言：** Dart
 - **描述：** dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
 - **标签：** `mobile`, `coding-agent`, `remote-control`

@@ -62,7 +62,7 @@
 
 - **⭐ 星标：** 152
 - **语言：** TypeScript
-- **描述：** 管理 DeepSeek Harness 中工具与技能的暴露策略，支持按需检索与调用。Manage tool and skill exposure in DeepSeek Harness with on-demand discovery and invocation. 
+- **描述：** ��理 DeepSeek Harness 中工具与技能的暴露策略，支持按需检索与调用。Manage tool and skill exposure in DeepSeek Harness with on-demand discovery and invocation. 
 - **标签：** `mcp`, `tool-discovery`, `skills`
 - **推荐理由：** 管理 DSH 中工具与技能的动态暴露。
 
