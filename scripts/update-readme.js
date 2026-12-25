@@ -52,7 +52,7 @@ function generateREADME(categorized) {
   md += "| **Total community stars** | " + totalStars.toLocaleString() + " ⭐ |\n";
   md += "| **Categories** | " + activeCats + " |\n";
   md += "| **Last updated** | " + now.replace("T", " ").substring(0, 19) + " UTC |\n";
-  md += "| **AI Model** | agnes-2.5-flash |\n\n";
+  md += "| **AI Model** | GitHub Copilot (Auto) |\n\n";
   md += "---\n\n";
   md += "## Top Plugins Right Now\n\n";
   md += "| Plugin | Stars | Why |\n|--------|-------|-----|\n";
@@ -179,7 +179,7 @@ function generateREADMEZh(categorized) {
   md += "| **社区总星标** | " + totalStars.toLocaleString() + " ⭐ |\n";
   md += "| **分类数量** | " + activeCats + " |\n";
   md += "| **最后更新** | " + now.replace("T", " ").substring(0, 19) + " UTC |\n";
-  md += "| **AI 模型** | agnes-2.5-flash |\n\n";
+  md += "| **AI 模型** | GitHub Copilot (Auto) |\n\n";
   md += "---\n\n";
   md += "## 热门插件\n\n";
   md += "| 插件 | 星标 | 简介 |\n|--------|-------|-----|\n";
