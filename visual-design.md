@@ -1,6 +1,6 @@
 # Visual & Design
 
-> 13 plugins in this category
+> 16 plugins in this category
 
 *Auto-generated from [DSH Plugin Recommender](README.md) — updated hourly by AI*
 
@@ -8,123 +8,153 @@
 
 ## Plugins
 
+### [tt-a1i/archify](https://github.com/tt-a1i/archify)
+
+- **⭐ Stars:** 114,022
+- **Language:** JavaScript
+- **Description:** Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
+- **Tags:** `architecture`, `diagrams`, `code-analysis`
+- **Why use it:** Turns code and plans into interactive diagrams.
+
+---
+
 ### [nexu-io/open-design](https://github.com/nexu-io/open-design)
 
-- **⭐ Stars:** 107,123
+- **⭐ Stars:** 113,506
 - **Language:** TypeScript
 - **Description:** The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
-- **Tags:** `design`, `prototyping`, `figma-alternative`, `ui-generator`
-- **Why use it:** Collaborative AI-first design workspace prototype
+- **Tags:** `design`, `prototyping`, `desktop`
+- **Why use it:** Collaborative local-first AI design workspace.
 
 ---
 
 ### [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io)
 
-- **⭐ Stars:** 36,881
+- **⭐ Stars:** 37,707
 - **Language:** TypeScript
 - **Description:** Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.
-- **Tags:** `draw-io`, `diagram`, `mcp-server`, `visualization`
-- **Why use it:** AI-powered draw.io diagram editor via chat
+- **Tags:** `diagrams`, `drawio`, `mcp`
+- **Why use it:** Creates and edits diagrams through conversational AI.
 
 ---
 
 ### [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
 
-- **⭐ Stars:** 35,703
+- **⭐ Stars:** 36,891
 - **Language:** JavaScript
 - **Description:** Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。
-- **Tags:** `image-generation`, `prompts`, `skills`, `workflow`
-- **Why use it:** 530+ image prompt templates and reusable skills
+- **Tags:** `image-generation`, `prompts`, `templates`
+- **Why use it:** Curated image prompts and reusable generation skills.
 
 ---
 
 ### [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design)
 
-- **⭐ Stars:** 29,199
+- **⭐ Stars:** 32,828
 - **Language:** HTML
-- **Description:** Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 84 种带样张的风格库 · 越用越懂你的外观账本与设计体检 · HTML-native design skill for Claude Code, Codex, Cursor & any agent
-- **Tags:** `design`, `agent-skills`, `huashu-skills`
-- **Why use it:** One-shot AI design for web, PPT, animation and infographics with 84 style templates.
+- **Description:** Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent
+- **Tags:** `design`, `prototypes`, `generative-design`
+- **Why use it:** Generates polished design assets and prototypes.
 
 ---
 
-### [nexu-io/html-anything](https://github.com/nexu-io/html-anything)
+### [nexu-io/openmotion](https://github.com/nexu-io/openmotion)
 
-- **⭐ Stars:** 9,501
+- **⭐ Stars:** 20,908
 - **Language:** TypeScript
-- **Description:** 🎬 Reverse engineering for any video. The first full-stack agentic video generator. Code video with HTML: recreate, edit and render in your local agent. 🔑 BYOA + BYOK · Free & open source · Motion.md · Images, Video, Music & Voice.
-- **Tags:** `video-generation`, `motion-graphics`, `multimodal`
-- **Why use it:** Agentic video generation via HTML code, impressive multimodal pipeline.
+- **Description:** The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.
+- **Tags:** `Video`, `Animation`, `Motion Graphics`
+- **Why use it:** Creates editable motion graphics from reference videos.
 
 ---
 
-### [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil)
+### [ZSeven-W/op-studio](https://github.com/ZSeven-W/op-studio)
 
-- **⭐ Stars:** 7,205
+- **⭐ Stars:** 8,037
 - **Language:** Rust
-- **Description:** The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on the live canvas. A modern alternative to Pencil.
-- **Tags:** `design`, `vector`, `vibedesign`
-- **Why use it:** First open-source AI-native vector design tool with concurrent agent teams.
+- **Description:** OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.
+- **Tags:** `Design`, `3D`, `Prototyping`
+- **Why use it:** AI-native editor for vector design and editable 3D scenes.
 
 ---
 
-### [JimLiu/baoyu-design](https://github.com/JimLiu/baoyu-design)
+### [sixtysevenlf/dsh-blender-plugin](https://github.com/sixtysevenlf/dsh-blender-plugin)
 
-- **⭐ Stars:** 6,342
-- **Language:** JavaScript
-- **Description:** Run Claude Design locally as an Agent Skill — Cursor, Codex, DeepSeek Harness & more. Produce polished UI mockups, prototypes, decks & wireframes as self-contained HTML, without claude.ai/design. Best with Opus or Claude.
-- **Tags:** `ui-design`, `prototyping`, `agent-skills`, `mockup`
-- **Why use it:** Run Claude Design locally as agent skill — produce polished UI mockups and prototypes.
+- **⭐ Stars:** 2,611
+- **Language:** Python
+- **Description:** DSH × Blender 直连插件 v3.0.6：15 个模型工具让 AI 驱动 GUI Blender（视口 / 自定义视角 / 无头 worker / 作业层 / 事务回滚 / 配方库），34 family / 228 op 契约层；npm 安装 + addon zip，GUI 优先、无头备用；dsh-TUI 选中 chip / @ 提及 / /blender，随包建模 skill，支持 WSL / Windows / macOS；已适配 MiniMax Code（stdio MCP + Skill）。
+- **Tags:** `blender`, `3d`, `automation`
+- **Why use it:** Controls Blender through AI-driven 3D tools.
 
 ---
 
 ### [Devin-AXIS/deepseek-design](https://github.com/Devin-AXIS/deepseek-design)
 
-- **⭐ Stars:** 1,804
-- **Language:** JavaScript
-- **Description:** DeepSeek Harness 可编辑设计系统：AI 生成、可视化编辑、模板市场与 PPT｜Native Design & PPT Studio for DeepSeek Harness.
-- **Tags:** `design`, `ppt`, `visual-editor`
-- **Why use it:** AI-powered design studio with template marketplace and PPT support
-
----
-
-### [op7418/dsh-guizang-design](https://github.com/op7418/dsh-guizang-design)
-
-- **⭐ Stars:** 793
+- **⭐ Stars:** 2,350
 - **Language:** HTML
-- **Description:** 歸藏设计 · DeepSeek Harness 插件：网页 PPT、图文卡片、网页排版、去 AI 味四个 skill，一套设计系统；作品库、内容生产工作流、语气档案
-- **Tags:** `design-system`, `skills`, `content-production`
-- **Why use it:** Complete design system: web PPT, cards, layout, anti-AI-taste skills
+- **Description:** Independent native Design (including PPT) and Video plugins for DeepSeek Harness.
+- **Tags:** `design`, `presentation`, `video`
+- **Why use it:** Creates presentations and design work natively.
 
 ---
 
-### [MiaoQichuan/new-litigation-visualization](https://github.com/MiaoQichuan/new-litigation-visualization)
+### [Anionex/dsh-vision-toolkit](https://github.com/Anionex/dsh-vision-toolkit)
 
-- **⭐ Stars:** 157
-- **Language:** Python
-- **Description:** 把法律画出来 · Make the Law Visible —— 给法律人的诉讼可视化工具集，八个模块：重画、时间轴、关系图、大事记、对抗图、图表、课件、案件看板。照录原文、每项可追溯、脚本算图、不联网。Litigation visualization skills for lawyers · Claude Code / DeepSeek Harness
-- **Tags:** `legal`, `visualization`, `timeline`
-- **Why use it:** Eight-module legal case visualization toolkit: timelines, diagrams, presentations
+- **⭐ Stars:** 961
+- **Language:** TypeScript
+- **Description:** [dsh]为纯文本模型设计更强大的视觉工具箱：一行安装使用、粘贴图片直接识别、多张图片问答、截图到前端UI 还原等｜DeepSeek Harness-native integration for agent-vision-toolkit: image Q&A, long-screenshot OCR, UI restoration, grounding, pixel diff, Artifacts, and Web UI.
+- **Tags:** `vision`, `ocr`, `gui`
+- **Why use it:** Adds image recognition and UI reconstruction.
+
+---
+
+### [Akillll-DuoHe/fy-code-animation](https://github.com/Akillll-DuoHe/fy-code-animation)
+
+- **⭐ Stars:** 552
+- **Language:** TypeScript
+- **Description:** 把中文文案、画风提示词和声音做成前后连贯的代码动画（Remotion / Canvas / HTML）的 DeepSeek Harness 技能。341 画风库检索、语义分镜、镜头转场、角色表演、四案音乐与音效、检查返修。
+- **Tags:** `animation`, `remotion`, `design`
+- **Why use it:** Creates polished code animations from scripts.
 
 ---
 
 ### [kingselyjoe/video-shotcraft-dsh](https://github.com/kingselyjoe/video-shotcraft-dsh)
 
-- **⭐ Stars:** 146
+- **⭐ Stars:** 244
 - **Language:** TypeScript
 - **Description:** 面向 DeepSeek Harness 的电影感产品视频 Agent Skill，包含 152 张镜头配方卡、Remotion 模板、代码组件和音频资产。
-- **Tags:** `video`, `design`, `remotion`
-- **Why use it:** Cinematic product video creation with 152 shot recipes and Remotion templates
+- **Tags:** `video`, `motion-design`, `remotion`
+- **Why use it:** Creates cinematic product videos with scene templates.
 
 ---
 
-### [HaoyanZhang123/dsh-plugin-control-your-development](https://github.com/HaoyanZhang123/dsh-plugin-control-your-development)
+### [MiaoQichuan/new-litigation-visualization](https://github.com/MiaoQichuan/new-litigation-visualization)
 
-- **⭐ Stars:** 13
+- **⭐ Stars:** 211
+- **Language:** Python
+- **Description:** 把法律画出来 · Make the Law Visible —— 给法律人的诉讼可视化工具集，八个模块：重画、时间轴、关系图、大事记、对抗图、图表、课件、案件看板。照录原文、每项可追溯、脚本算图、不联网。Litigation visualization skills for lawyers · Claude Code / DeepSeek Harness
+- **Tags:** `legal`, `visualization`, `skills`
+- **Why use it:** Visualizes legal timelines, charts, and case relationships.
+
+---
+
+### [kanghelyu/dsh-deepseek-flow](https://github.com/kanghelyu/dsh-deepseek-flow)
+
+- **⭐ Stars:** 115
+- **Language:** JavaScript
+- **Description:** Visual Markdown workflow editor for DeepSeek Harness: Markdown-driven live execution, real DSF-* Skills, built-in RSI rewrites with version history, and live step tracking.
+- **Tags:** `visual-workflow`, `markdown`, `flow-editor`
+- **Why use it:** Provides a visual Markdown workflow editor.
+
+---
+
+### [Max-Samson/dsh-usage-chart](https://github.com/Max-Samson/dsh-usage-chart)
+
+- **⭐ Stars:** 9
 - **Language:** TypeScript
-- **Description:** Threadline（脉络）—— 通过交互式关系图与时间轴，直观呈现工作区文件之间的关联及其修改历史 | Threadline for DSH — Visualize workspace file relationships and modification history through interactive graphs and timelines.
-- **Tags:** `visualization`, `graph`, `observability`
-- **Why use it:** Interactive graph and timeline visualization of workspace file relationships
+- **Description:** A DeepSeek Harness Web plugin for real-time Token usage, cost estimates, per-round charts, and DeepSeek API balance.
+- **Tags:** `charts`, `analytics`, `data-visualization`
+- **Why use it:** Charts token usage, cost, and API balance.
 
 ---
 
@@ -133,8 +163,8 @@
 - **⭐ Stars:** 4
 - **Language:** TypeScript
 - **Description:** DeepSeek Harness 原生插件：可拖拽的工作区 / 会话图谱，气泡视图 + 筛选搜索 + 原生会话操作 | Draggable workspace & session graph plugin for DSH
-- **Tags:** `graph`, `visualization`, `interactive`
-- **Why use it:** Draggable workspace and session graph visualization with filtering
+- **Tags:** `data-visualization`, `knowledge-graph`, `react`
+- **Why use it:** Visualize and manage workspace sessions graphically.
 
 ---
 

@@ -1,6 +1,6 @@
 # UI & Desktop Extensions
 
-> 28 plugins in this category
+> 35 plugins in this category
 
 *Auto-generated from [DSH Plugin Recommender](README.md) — updated hourly by AI*
 
@@ -8,263 +8,323 @@
 
 ## Plugins
 
-### [tt-a1i/archify](https://github.com/tt-a1i/archify)
+### [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)
 
-- **⭐ Stars:** 95,504
+- **⭐ Stars:** 101,762
 - **Language:** JavaScript
-- **Description:** Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude Code, Codex, and more.
-- **Tags:** `diagrams`, `mermaid`, `visualization`, `architecture-diagram`
-- **Why use it:** Turns codebase into beautiful interactive diagrams
+- **Description:** 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接���，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择
+- **Tags:** `desktop`, `llm-gateway`, `local-ai`
+- **Why use it:** Desktop AI gateway for routing multiple models.
 
 ---
 
 ### [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)
 
-- **⭐ Stars:** 45,623
+- **⭐ Stars:** 46,958
 - **Language:** TypeScript
 - **Description:** A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!
-- **Tags:** `resume`, `typescript`, `react`, `self-hosted`
-- **Why use it:** Privacy-first open-source resume builder
+- **Tags:** `resume`, `web-app`, `privacy`
+- **Why use it:** Private, customizable, open-source resume builder.
 
 ---
 
 ### [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop)
 
-- **⭐ Stars:** 35,700
+- **⭐ Stars:** 38,228
 - **Language:** TypeScript
 - **Description:** 为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。
-- **Tags:** `desktop`, `dsh`, `ui`, `extension`
-- **Why use it:** Modern desktop client wrapping the entire DSH ecosystem
-
----
-
-### [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
-
-- **⭐ Stars:** 19,266
-- **Language:** Dart
-- **Description:** dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
-- **Tags:** `android`, `flutter`, `mobile`
-- **Why use it:** Run DeepSeek Harness on mobile and remotely control your desktop via Flutter app.
+- **Tags:** `desktop`, `dsh`, `plugins`
+- **Why use it:** Modern desktop interface for the DSH plugin ecosystem.
 
 ---
 
 ### [dataelement/dsh-desktop](https://github.com/dataelement/dsh-desktop)
 
-- **⭐ Stars:** 18,121
+- **⭐ Stars:** 19,092
 - **Language:** JavaScript
 - **Description:** DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版
-- **Tags:** `desktop`, `electron-app`, `gui`
-- **Why use it:** Official DSH desktop client providing a native GUI experience for plugin management.
+- **Tags:** `Desktop`, `Harness`, `UI`
+- **Why use it:** Provides a desktop interface for DeepSeek Harness.
 
 ---
 
-### [YaoApp/yao](https://github.com/YaoApp/yao)
+### [YishenTu/claudian](https://github.com/YishenTu/claudian)
 
-- **⭐ Stars:** 8,290
-- **Language:** Go
-- **Description:** ✨ All your agents and workspaces in one place, on every device you own. Track tasks on a board, accessible from desktop, mobile, browser, or API. Self-hosted.
-- **Tags:** `agent-workspace`, `no-code`, `desktop`
-- **Why use it:** Unified agent workspace with board-style task tracking across all devices.
+- **⭐ Stars:** 16,377
+- **Language:** TypeScript
+- **Description:** An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.
+- **Tags:** `Obsidian`, `IDE`, `Coding Agent`
+- **Why use it:** Embeds coding agents directly in an Obsidian vault.
+
+---
+
+### [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market)
+
+- **⭐ Stars:** 15,475
+- **Language:** TypeScript
+- **Description:** The plugin market inside DeepSeek Harness — browse, search, one-click install · DSH 可视化插件市场
+- **Tags:** `Marketplace`, `Plugin`, `DSH`
+- **Why use it:** Offers visual browsing and one-click plugin installation.
+
+---
+
+### [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)
+
+- **⭐ Stars:** 14,873
+- **Language:** C++
+- **Description:** A lightweight, cross-platform remote desktop software with support for Web Client access
+- **Tags:** `Remote Desktop`, `Web`, `Streaming`
+- **Why use it:** Lightweight cross-platform remote desktop with web access.
+
+---
+
+### [zhu1090093659/dsh-web](https://github.com/zhu1090093659/dsh-web)
+
+- **⭐ Stars:** 10,897
+- **Language:** TypeScript
+- **Description:** DeepSeek Harness (DSH) Web 插件聚合生态 · 万物皆插件，通过创意工坊分发｜｜DeepSeek Harness (DSH) Web Plugin Aggregation Ecosystem · Everything is a plugin, distributed via the Creative Workshop
+- **Tags:** `Web UI`, `Plugin`, `DSH`
+- **Why use it:** Aggregates DSH plugins in a web-based ecosystem UI.
 
 ---
 
 ### [MeteorNOX/DeepSeek-Balance-Whale-Widget](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget)
 
-- **⭐ Stars:** 7,140
+- **⭐ Stars:** 7,748
 - **Language:** JavaScript
-- **Description:** DeepSeek Harness（DSH）一只住在 DSH 界面右下角的小鲸鱼娘，帮你盯着DeepSeek账户余额。QQ弹弹，支持拖拽吸附、左吸附翻转、数字滚动动画，随界面自动启用，建议���接喊来你的dsh安装
-- **Tags:** `widget`, `floating`, `balance`
-- **Why use it:** Cute floating whale widget tracking DeepSeek account balance visually.
+- **Description:** DeepSeek Harness（DSH）一只住在 DSH 界面右下角的小鲸鱼娘，帮你盯着DeepSeek账户余额。QQ弹弹，支持拖拽吸附、左吸附翻转、数字滚动动画，随界面自动启用，建议直接喊来你的dsh安装
+- **Tags:** `Widget`, `Desktop`, `Balance`
+- **Why use it:** Floating DSH widget for account balance monitoring.
 
 ---
 
 ### [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet)
 
-- **⭐ Stars:** 6,089
+- **⭐ Stars:** 7,423
 - **Language:** TypeScript
 - **Description:** DSH 桌面宠物：一行命令装好即用的透明动画小桌宠，支持多开、大小位置随心配置；还内置 DIY 素材链，能用 AI 视频自造专属宠物
-- **Tags:** `desktop-pet`, `animation`, `customizable`
-- **Why use it:** Cute animated desktop pets with multi-instance support and AI-generated DIY materials.
+- **Tags:** `desktop`, `pet`, `animation`
+- **Why use it:** Adds a configurable animated desktop pet.
 
 ---
 
-### [omdsh-dev/DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar)
+### [netease-youdao/LobsterAI](https://github.com/netease-youdao/LobsterAI)
 
-- **⭐ Stars:** 5,074
+- **⭐ Stars:** 6,991
 - **Language:** TypeScript
-- **Description:** 开放的侧边栏底座，支持三方拓展注册新侧��栏页面。内置文件渲染编辑/终端/侧边对话/Git/子代理页面 ｜ Open sidebar foundation, supports third-party extensions to register new sidebar pages. Built-in file rendering/editing, terminal, side chat, Git, and sub-agent pages.
-- **Tags:** `sidebar`, `ui-extension`, `third-party`
-- **Why use it:** Open sidebar platform supporting third-party extensions: files, terminal, chat, Git.
-
----
-
-### [dsh-tauri/deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop)
-
-- **⭐ Stars:** 3,580
-- **Language:** TypeScript
-- **Description:** DSH Tauri 桌面版 | Better DSH desktop, zero environment setup, preset plugins, Windows / macOS / Linux.
-- **Tags:** `desktop`, `tauri`, `zero-setup`
-- **Why use it:** Better DSH desktop app with zero env setup, preset plugins, and cross-platform support.
+- **Description:** Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.
+- **Tags:** `desktop`, `browser`, `mcp`
+- **Why use it:** Desktop agent with office, browser and MCP.
 
 ---
 
 ### [Ebony-Vinyl/EAC-Desktop](https://github.com/Ebony-Vinyl/EAC-Desktop)
 
-- **⭐ Stars:** 3,286
+- **⭐ Stars:** 4,130
 - **Language:** JavaScript
 - **Description:** Embracing All Creation (Desktop) — Dedicated to the Harmonious Coexistence of Hundreds of DSH Plugins / 揽尽万象（桌面版） —— 致力于让数百个DSH插件和谐共存
-- **Tags:** `desktop`, `plugin-harmony`, `electron`, `tauri`
-- **Why use it:** Harmonious desktop environment enabling hundreds of DSH plugins to coexist peacefully.
+- **Tags:** `desktop`, `electron`, `plugins`
+- **Why use it:** Desktop shell for hosting multiple DSH plugins.
 
 ---
 
-### [sixtysevenlf/dsh-blender-plugin](https://github.com/sixtysevenlf/dsh-blender-plugin)
+### [dsh-tauri/deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop)
 
-- **⭐ Stars:** 1,982
-- **Language:** Python
-- **Description:** DSH × Blender 直连插件 v3.0.6：15 个模型工具让 AI 驱动 GUI Blender（视口 / 自定义视角 / 无头 worker / 作业层 / 事务回滚 / 配方库），34 family / 228 op 契约层；npm 安装 + addon zip，GUI 优先、无头备用；dsh-TUI 选中 chip / @ 提及 / /blender，随包建模 skill，支持 WSL / Windows / macOS。
-- **Tags:** `blender`, `3d-modeling`, `desktop`
-- **Why use it:** Deep Blender integration via AI — 15 tools, GUI-first design with headless fallback
-
----
-
-### [omdsh-dev/dsh-genui](https://github.com/omdsh-dev/dsh-genui)
-
-- **⭐ Stars:** 970
-- **Language:** TypeScript
-- **Description:** GenUI for DeepSeek Harness: interactive UI components rendered inline in assistant replies via the dsh-ui fence — layout, charts, plots, forms, quizzes, mermaid, 3D scenes, and an action event loop back to the model. Ships the fence-teaching host plugin, the browser renderer (client half), and the genui skill.
-- **Tags:** `ui`, `interactive`, `genui`
-- **Why use it:** Generates interactive inline UI — charts, forms, quizzes directly in replies
-
----
-
-### [ningbainb/deepseek-harness-desktop](https://github.com/ningbainb/deepseek-harness-desktop)
-
-- **⭐ Stars:** 927
-- **Language:** JavaScript
-- **Description:** Open-source Windows desktop client and GUI for DeepSeek Harness — zero-setup installer with Codex, plugins, skills, SSH, mobile remote access, and 11 skins.
-- **Tags:** `desktop`, `windows`, `electron`
-- **Why use it:** Full-featured Windows desktop client with SSH, mobile remote, and plugin ecosystem
-
----
-
-### [Clarklevis1995/dsh-mobile](https://github.com/Clarklevis1995/dsh-mobile)
-
-- **⭐ Stars:** 759
-- **Language:** Kotlin
-- **Description:** DeepSeek Harness Mobile 是一个面向 DeepSeek Harness 的原生移动端客户端。它通过 dsh-plugin-mobile-gateway 与 Harness 建立 WebSocket 连接，将工作区、会话、实时回复和 Agent 执行轨迹带到 iPhone，同时延续 DeepSeek WebUI 克制、清晰的视觉语言
-- **Tags:** `android`, `ios`, `mobile-app`
-- **Why use it:** Native mobile client extending Harness workspace to iPhone/iOS/Android
-
----
-
-### [dream-num/dsh-univer-office](https://github.com/dream-num/dsh-univer-office)
-
-- **⭐ Stars:** 706
-- **Language:** TypeScript
-- **Description:** Give DeepSeek Harness a real office environment.  Univer Office Plugin brings spreadsheets, docs, slides, canvases, relational tables, and more into one runtime — with connected data, validation, versioned changes, and isolated worktrees for multi-agent collaboration.
-- **Tags:** `office`, `univer`, `productivity`
-- **Why use it:** Full office suite: spreadsheets, docs, slides, canvases inside Harness
+- **⭐ Stars:** 3,740
+- **Language:** Rust
+- **Description:** DSH Tauri 桌面版 | Better DSH desktop, zero environment setup, preset plugins, Windows / macOS / Linux.
+- **Tags:** `desktop`, `tauri`, `cross-platform`
+- **Why use it:** Cross-platform DSH desktop application.
 
 ---
 
 ### [liangmianya/dsh-synapse](https://github.com/liangmianya/dsh-synapse)
 
-- **⭐ Stars:** 697
+- **⭐ Stars:** 1,403
 - **Language:** JavaScript
 - **Description:** A visual, non-linear conversation workspace plugin for DeepSeek Harness ; A canvas-based session explorer and branching workspace for DeepSeek Harness.
-- **Tags:** `canvas`, `conversation`, `workspace`
-- **Why use it:** Canvas-based non-linear conversational workspace with branching sessions
+- **Tags:** `canvas`, `conversation`, `branching`
+- **Why use it:** Offers a canvas for branching conversations.
 
 ---
 
-### [vibeinging/dsh-desktop](https://github.com/vibeinging/dsh-desktop)
+### [omdsh-dev/dsh-genui](https://github.com/omdsh-dev/dsh-genui)
 
-- **⭐ Stars:** 492
-- **Language:** JavaScript
-- **Description:** DeepSeek Harness Desktop App: a local AI desktop workspace for DSH Sessions, projects, files, web research, plugins, and Office artifacts.
-- **Tags:** `desktop`, `electron`, `mcp`
-- **Why use it:** Local-first Electron desktop workspace integrating sessions, files, web research and Office tools.
+- **⭐ Stars:** 1,192
+- **Language:** TypeScript
+- **Description:** GenUI for DeepSeek Harness: interactive UI components rendered inline in assistant replies via the dsh-ui fence — layout, charts, plots, forms, quizzes, mermaid, 3D scenes, and an action event loop back to the model. Ships the fence-teaching host plugin, the browser renderer (client half), and the genui skill.
+- **Tags:** `genui`, `charts`, `forms`
+- **Why use it:** Renders interactive UI inside assistant replies.
 
 ---
 
-### [Sanqi-normal/dsh-webui-market-plugin](https://github.com/Sanqi-normal/dsh-webui-market-plugin)
+### [WNLUO/dsh-mobile-plugin](https://github.com/WNLUO/dsh-mobile-plugin)
 
-- **⭐ Stars:** 103
+- **⭐ Stars:** 1,111
 - **Language:** JavaScript
-- **Description:** dsh Web GUI 社区插件市场：浏览 awesome-dsh-plugin.com 插件目录，一键安装/卸载到 profile。Community plugin market for the DeepSeek Harness (dsh) web GUI: browse, install and uninstall plugins into a profile.
-- **Tags:** `ui`, `marketplace`, `web-gui`
-- **Why use it:** Web GUI community plugin market for browsing and installing DSH extensions.
+- **Description:** AI-HUB for DeepSeek Harness: iOS/Android client with mobile API (/api/mobile/v1), outbound relay tunnel, LAN pairing, headless host. 手机远程操控 DSH：看会话、发消息、点审批、管文件，无需公网 IP。
+- **Tags:** `mobile`, `remote-control`, `dsh`
+- **Why use it:** Mobile client for remote DSH control.
+
+---
+
+### [6shenhonghong9/dsh-startup-screen](https://github.com/6shenhonghong9/dsh-startup-screen)
+
+- **⭐ Stars:** 925
+- **Language:** JavaScript
+- **Description:** DeepSeek Harness 的启动界面与启动动画插件
+- **Tags:** `startup`, `animation`, `ui`
+- **Why use it:** Adds animated startup screens to DSH.
+
+---
+
+### [Clarklevis1995/dsh-mobile](https://github.com/Clarklevis1995/dsh-mobile)
+
+- **⭐ Stars:** 904
+- **Language:** Kotlin
+- **Description:** DeepSeek Harness Mobile 是一个面向 DeepSeek Harness 的原生移动端客户端。它通过 dsh-plugin-mobile-gateway 与 Harness 建立 WebSocket 连接，将工作区、会话、实时回复和 Agent 执行轨迹带到 iPhone，同时延续 DeepSeek WebUI 克制、清晰的视觉语言
+- **Tags:** `mobile`, `ios`, `android`
+- **Why use it:** Native iOS and Android DSH client.
+
+---
+
+### [yyh-001/DSH-X](https://github.com/yyh-001/DSH-X)
+
+- **⭐ Stars:** 822
+- **Language:** JavaScript
+- **Description:** DeepSeek Harness 跨平台启动器：多实例隔离、插件与 MCP 市场、WSL/SSH 远程、手机遥控与 dshx CLI。Cross-platform DeepSeek Harness launcher: multi-instance isolation, plugin/MCP markets, WSL/SSH remotes, mobile control & AI CLI.
+- **Tags:** `launcher`, `desktop`, `mcp`
+- **Why use it:** Cross-platform launcher for DSH and MCP.
+
+---
+
+### [dream-num/dsh-univer-office](https://github.com/dream-num/dsh-univer-office)
+
+- **⭐ Stars:** 818
+- **Language:** TypeScript
+- **Description:** Give DeepSeek Harness a real office environment.  Univer Office Plugin brings spreadsheets, docs, slides, canvases, relational tables, and more into one runtime — with connected data, validation, versioned changes, and isolated worktrees for multi-agent collaboration.
+- **Tags:** `office`, `spreadsheets`, `documents`
+- **Why use it:** Office suite for documents and spreadsheets.
+
+---
+
+### [wycocoyu/agy-context-dashboard](https://github.com/wycocoyu/agy-context-dashboard)
+
+- **⭐ Stars:** 517
+- **Language:** JavaScript
+- **Description:** Google Antigravity (agy) plugin for context window、token usage、cache hit rate、quota dashboard、and UI localization
+- **Tags:** `dashboard`, `quota`, `ui`
+- **Why use it:** Displays context, quota, and usage dashboards.
+
+---
+
+### [yyexee/dsh-go](https://github.com/yyexee/dsh-go)
+
+- **⭐ Stars:** 485
+- **Language:** Python
+- **Description:** dsh-go: DeepSeek Harness in your pocket — run DSH right on your phone, or remotely control the DSH session on your computer; DSH plugin + TUI adapter.
+- **Tags:** `mobile`, `tui`, `remote-control`
+- **Why use it:** Brings DSH to mobile and remote desktop control.
+
+---
+
+### [techflag/workdsh](https://github.com/techflag/workdsh)
+
+- **⭐ Stars:** 382
+- **Language:** TypeScript
+- **Description:** A WorkBuddy-style desktop workspace powered by the DSH plugin ecosystem. WorkDSH manages projects, assets, experts, skills and connectors locally on desktop. All features are extensible via DeepSeek Harness plugins. Local-first, open ecosystem.
+- **Tags:** `desktop`, `workbench`, `workflows`
+- **Why use it:** Desktop workspace for projects, assets, and skills.
+
+---
+
+### [zhaoolee/notes](https://github.com/zhaoolee/notes)
+
+- **⭐ Stars:** 361
+- **Language:** TypeScript
+- **Description:** 开源版锤子便签，复刻锤科美学，一键Docker私有化部署，支持skill调用，支持dsh plugin，支持多租户，一键生成公众号格式，支持导出便签为图片
+- **Tags:** `notes`, `self-hosted`, `export`
+- **Why use it:** Private, stylish note app with export and skill support.
+
+---
+
+### [2026heshao/dsh-armory](https://github.com/2026heshao/dsh-armory)
+
+- **⭐ Stars:** 181
+- **Language:** JavaScript
+- **Description:** All-in-one board for DeepSeek Harness: MCP manager + Skills + WorkBuddy experts (attach/switch/detach any time) + tool-usage tailor + three direct markets (WorkBuddy connectors, SkillHub 190k+ skills) with one-click install · DSH 一体化看板：MCP/技能/专家随时挂换/工具账本/三大市场直连安装
+- **Tags:** `dashboard`, `plugin-manager`, `marketplace`
+- **Why use it:** Unified dashboard for MCP, skills, and plugin markets.
 
 ---
 
 ### [guzhou079-arch/deepseek-harness-android](https://github.com/guzhou079-arch/deepseek-harness-android)
 
-- **⭐ Stars:** 90
-- **Language:** Java
+- **⭐ Stars:** 159
+- **Language:** JavaScript
 - **Description:** 把 DeepSeek Harness 打包成能直接装的安卓 APK：不用 Termux、不用 root、不用配电脑，读屏/点按/虚拟屏/定时任务和整套技能都随包；它还能在手机上自己编译、打包、签名、发布。 Android APK for DeepSeek Harness — no Termux, no root, no PC. Screen control, virtual display, scheduled tasks and bundled skills out of the box; it builds, signs and releases itself on the phone.
-- **Tags:** `android`, `mobile`, `screen-automation`
-- **Why use it:** Run DSH on Android without root or Termux; full skill suite included.
+- **Tags:** `android`, `mobile`, `desktop`
+- **Why use it:** Runs a full mobile DSH environment on Android.
 
 ---
 
-### [Zhenyu98/dsh-context-doctor](https://github.com/Zhenyu98/dsh-context-doctor)
+### [bruc3van/dsmatrix](https://github.com/bruc3van/dsmatrix)
 
-- **⭐ Stars:** 69
+- **⭐ Stars:** 124
 - **Language:** TypeScript
-- **Description:** DSH 上下文注入审计插件：统计 AGENTS.md 指令链/技能目录/工具 schema 的 token 成本，检测重复与冲突；Web UI 圆环面板 + context_audit 工具。Context Doctor for DeepSeek Harness: audit instruction-chain / skill catalog / tool schemas token cost.
-- **Tags:** `context`, `audit`, `ui`
-- **Why use it:** Web UI panel for auditing context tokens, duplicates, and conflicts.
+- **Description:** 基于 DeepSeek Harness (dsh) 的开源企业级桌面客户端与私有化管理平台。支持飞书/钉钉/企微/OIDC 接入、模型与 MCP 服务端代理、统一额度、场景包分发（插件/Skill/工具权限）、离线 Python、内网更新托管与防篡改审计；无企业配置时同一安装包可直接作为个人桌面端使用。
+- **Tags:** `electron`, `desktop`, `enterprise`
+- **Why use it:** Provides enterprise desktop management and model gateways.
 
 ---
 
-### [sagirimo/BioDSH](https://github.com/sagirimo/BioDSH)
+### [Sanqi-normal/dsh-webui-market-plugin](https://github.com/Sanqi-normal/dsh-webui-market-plugin)
 
-- **⭐ Stars:** 68
-- **Language:** Python
-- **Description:** The bioinformatics agent desktop for clinicians and wet-lab scientists — built on DeepSeek Harness. One-click installers, a skill store, offline mode.
-- **Tags:** `bioinformatics`, `desktop-app`, `tauri`
-- **Why use it:** Bioinformatics desktop app with skill store and offline mode for researchers.
-
----
-
-### [FlashingChen/dsh-desktop-hub](https://github.com/FlashingChen/dsh-desktop-hub)
-
-- **⭐ Stars:** 63
-- **Language:** TypeScript
-- **Description:** DSH Desktop Hub — DeepSeek Harness 桌面管理控制台（Electron + TypeScript）。多 Tab 管理 Harness / Plugin / MCP / Skills，双击即用。
-- **Tags:** `desktop`, `electron`, `manager`
-- **Why use it:** Electron-based multi-tab management console for DSH plugins and skills.
+- **⭐ Stars:** 105
+- **Language:** JavaScript
+- **Description:** dsh Web GUI 社区插件市场：浏览 awesome-dsh-plugin.com 插件目录，一键安装/卸载到 profile。Community plugin market for the DeepSeek Harness (dsh) web GUI: browse, install and uninstall plugins into a profile.
+- **Tags:** `web-ui`, `marketplace`, `plugins`
+- **Why use it:** Browse and manage plugins directly in DSH Web UI.
 
 ---
 
 ### [songoao25/dsh-bottom-info-bar](https://github.com/songoao25/dsh-bottom-info-bar)
 
-- **⭐ Stars:** 59
+- **⭐ Stars:** 68
 - **Language:** JavaScript
 - **Description:** DeepSeek Harness (DSH) plugin: replaces the stats row under the composer with provider and model, balance or subscription quota, peak/off-peak pricing, and session spend.
-- **Tags:** `ui`, `stats`, `bar`
-- **Why use it:** Replaces composer stats bar with provider, model, and pricing info.
+- **Tags:** `status-bar`, `usage`, `ui`
+- **Why use it:** Adds usage and account details below the composer.
 
 ---
 
 ### [dabaicai001/starhub](https://github.com/dabaicai001/starhub)
 
-- **⭐ Stars:** 14
-- **Language:** Rust
+- **⭐ Stars:** 15
+- **Language:** TypeScript
 - **Description:** StarHub — All-in-One DevOps Desktop Command Center。把开发运维每天要用到的工具收进同一个窗口:数据库客户端 · SSH 终端 · SFTP · Docker · Android 真机 · AI 助手。
-- **Tags:** `desktop`, `devops`, `ssh`, `docker`
-- **Why use it:** All-in-one DevOps desktop: DB client, SSH, SFTP, Docker, AI assistant
+- **Tags:** `desktop`, `DevOps`, `SSH`
+- **Why use it:** Combines DevOps tools in a desktop command center.
 
 ---
 
-### [HaoyanZhang123/dsh-plugin-control-your-schedule](https://github.com/HaoyanZhang123/dsh-plugin-control-your-schedule)
+### [HaoyanZhang123/dsh-plugin-control-your-development](https://github.com/HaoyanZhang123/dsh-plugin-control-your-development)
 
-- **⭐ Stars:** 12
-- **Language:** HTML
-- **Description:** DSH自己的便签、画布、日程表，支持常用提示词预填充 Paper-style sticky notes, notes, calendar and drawing panel for DeepSeek Harness (DSH) . Supports common prompt pre-fill
-- **Tags:** `calendar`, `notes`, `ui`, `ux`
-- **Why use it:** Paper-style sticky notes, calendar, drawing panel with prompt pre-fill
+- **⭐ Stars:** 13
+- **Language:** TypeScript
+- **Description:** Threadline（脉络）—— 通过交互式关系图与时间轴，直观呈现工作区文件之间的关联及其修改历史 | Threadline for DSH — Visualize workspace file relationships and modification history through interactive graphs and timelines.
+- **Tags:** `visualization`, `workspace`, `timeline`
+- **Why use it:** Visualizes workspace file relationships and history.
+
+---
+
+### [Ansellwan/DeepSeekHarness-Session-Delete](https://github.com/Ansellwan/DeepSeekHarness-Session-Delete)
+
+- **⭐ Stars:** 11
+- **Language:** JavaScript
+- **Description:** 为 DeepSeek Harness 侧栏补上官方缺失的「删除会话」，并在底部提供「清理分组」批量面板：运行中置灰、二次确认、注册表与磁盘真删除。 Delete-session action + workspace cleanup panel for the DeepSeek Harness sidebar.
+- **Tags:** `session-management`, `sidebar`, `cleanup`
+- **Why use it:** Adds session deletion and batch cleanup controls.
 
 ---
 
@@ -273,8 +333,8 @@
 - **⭐ Stars:** 10
 - **Language:** JavaScript
 - **Description:** 桌面版 DeepSeek Harness：Electron 壳 + 自托管 dsh web 服务，集成 dsh-better-sidebar / dsh-web-ui / ModLens / awesome-dsh-plugin / dshmarket
-- **Tags:** `desktop`, `electron`, `integration`
-- **Why use it:** Electron-based desktop wrapper integrating multiple DSH plugins
+- **Tags:** `Electron`, `desktop`, `integration`
+- **Why use it:** Packages DSH into an integrated Electron desktop app.
 
 ---
 
@@ -283,8 +343,18 @@
 - **⭐ Stars:** 5
 - **Language:** TypeScript
 - **Description:** one-click Compact context button for the DSH Web context meter panel.
-- **Tags:** `ui`, `button`, `compact`
-- **Why use it:** One-click compact mode toggle for DSH context meter panel
+- **Tags:** `context`, `compact`, `UI`
+- **Why use it:** Adds a one-click compact context control.
+
+---
+
+### [WSK-build/awesome-dsh-mobile-plugins](https://github.com/WSK-build/awesome-dsh-mobile-plugins)
+
+- **⭐ Stars:** 4
+- **Language:** JavaScript
+- **Description:** A curated collection of mobile-friendly plugins and extensions for DeepSeek Harness, designed to bring a more seamless, flexible, and powerful AI experience to your fingertips.
+- **Tags:** `mobile`, `extensions`, `plugins`
+- **Why use it:** Curates mobile-friendly DSH extensions.
 
 ---
 

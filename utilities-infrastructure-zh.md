@@ -1,6 +1,6 @@
 # 实用工具与基础设施
 
-> 本分类共 20 个插件
+> 本分类共 27 个插件
 
 *由 AI 自动生成，每小时更新 · 来源：[DSH 插件推荐列表](README-zh.md)*
 
@@ -8,193 +8,253 @@
 
 ## 插件列表
 
-### [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
+### [morluto/rea](https://github.com/morluto/rea)
 
-- **⭐ 星标：** 278,618
+- **⭐ 星标：** 510,452
 - **语言：** TypeScript
-- **描述：** DeepSeek Harness: Everything is a Plugin.
-- **标签：** `dsh`, `cordis`, `plugin-system`, `infrastructure`
-- **推荐理由：** 支持插件扩展的核心平台框架
+- **描述：** Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
+- **标签：** `reverse-engineering`, `developer-tools`, `security`
+- **推荐理由：** 用于逆向分析应用与二进制文件
 
 ---
 
 ### [tw93/Mole](https://github.com/tw93/Mole)
 
-- **⭐ 星标：** 74,605
+- **⭐ 星标：** 79,047
 - **语言：** Shell
 - **描述：** 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.
-- **标签：** `cleaner`, `macos`, `windows`, `utility`
-- **推荐理由：** 跨平台开源系统清理工具
-
----
-
-### [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)
-
-- **⭐ 星标：** 69,433
-- **语言：** JavaScript
-- **描述：** 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.
-- **标签：** `free-model`, `llm`, `provider`, `utility`
-- **推荐理由：** 免登录免费使用前沿AI模型
+- **标签：** `system-cleaner`, `cli`, `desktop`
+- **推荐理由：** 保持 Mac 与 Windows 系统清洁高速
 
 ---
 
 ### [Molunerfinn/PicGo](https://github.com/Molunerfinn/PicGo)
 
-- **⭐ 星标：** 27,481
+- **⭐ 星标：** 27,604
 - **语言：** TypeScript
 - **描述：** :rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosting services  (S3, GitHub, Cloudflare R2, Imgur, Aliyun OSS...). Paste, upload, done.
-- **标签：** `image`, `electron-app`, `uploader`
-- **推荐理由：** 支持60+图床的终极图片上传工具，集成主流云存储。
+- **标签：** `image-upload`, `cloud-storage`, `desktop`
+- **推荐理由：** 向众多云图床上传图片
 
 ---
 
-### [dataelement/bisheng](https://github.com/dataelement/bisheng)
+### [nocobase/nocobase](https://github.com/nocobase/nocobase)
 
-- **⭐ 星标：** 12,248
-- **语言：** Python
-- **描述：** BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management, desktop agent integration, and vibecoding app hosting with unified model management, evaluation, observability, access control, and enterprise administration.
-- **标签：** `enterprise`, `workflow`, `orchestration`
-- **推荐理由：** 企业级开源Agent平台，支持AI应用构建与部署编排。
-
----
-
-### [superdesigndev/treg](https://github.com/superdesigndev/treg)
-
-- **⭐ 星标：** 7,793
-- **语言：** Python
-- **描述：** OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn
-- **标签：** `api-keys`, `proxy`, `registry`
-- **推荐理由：** Agent工具API密钥的统一注册中心与代理服务。
-
----
-
-### [yjh051108/dsh-routing-suite](https://github.com/yjh051108/dsh-routing-suite)
-
-- **⭐ 星标：** 7,015
-- **语言：** JavaScript
-- **描述：** dsh-routing-suite — injector + router-standard kit: install the runtime injector first, then the task-aware reasoning-mode router preset (measured P1-P23).
-- **标签：** `routing`, `router`, `infrastructure`
-- **推荐理由：** 任务感知推理模式路由器，优化DSH模型路由策略。
+- **⭐ 星标：** 25,386
+- **语言：** TypeScript
+- **描述：** NocoBase is the open-source foundation for building business software with AI.  With 30+ built-in enterprise capabilities including authentication, permissions, organization management, and approvals, coding agents ship faster and more reliably.
+- **标签：** `low-code`, `internal-tools`, `workflow`
+- **推荐理由：** 用于构建企业内部应用的低代码平台
 
 ---
 
 ### [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge)
 
-- **⭐ 星标：** 6,804
+- **⭐ 星标：** 21,872
 - **语言：** JavaScript
 - **描述：** dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。
-- **标签：** `backup`, `prompt-management`, `utility`
-- **推荐理由：** 社区维护工具，提示词管理与本地备份回滚。
+- **标签：** `Prompt Management`, `Backup`, `DSH`
+- **推荐理由：** 提供提示词管理、诊断和回滚。
 
 ---
 
-### [T-Auto/dsh-ops](https://github.com/T-Auto/dsh-ops)
+### [mmparko/dsh-purge](https://github.com/mmparko/dsh-purge)
 
-- **⭐ 星标：** 5,696
+- **⭐ 星标：** 7,516
 - **语言：** JavaScript
-- **描述：** A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时
-- **标签：** `optimization`, `tokens`, `utility`
-- **推荐理由：** 降低Token消耗与任务耗时的高效操作工具。
-
----
-
-### [bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context)
-
-- **⭐ 星标：** 4,932
-- **语言：** TypeScript
-- **描述：** The best DeepSeek Harness plugin for context insight and management, with context dashboard / browser / sidebar and context command, for context statistics, composition, breakdown, evolution details, agent teams, understanding how the context is made of, and how it evolves. 一站式 DeepSeek Harness 上下文可视化插件，Context 面板、浏览器、侧栏、命令，透视上下文组成、演进、压缩、多 Agent等。
-- **标签：** `context`, `management`, `dashboard`
-- **推荐理由：** 最佳上下文管理插件，含仪表板与统计分析。
+- **描述：** DeepSeek Harness 破甲 (mirror of YuJunZhiXue/dsh-purge) — 上游即将删库，此为本仓库全量镜像：含全部分支/73 个 tag/完整提交历史。原作者署名与二开要求见 README 署名章节。
+- **标签：** `Archive`, `Mirror`, `Prompt Security`
+- **推荐理由：** 完整镜像保存DSH破甲项目及历史。
 
 ---
 
 ### [liguobao/ds-harness-remote](https://github.com/liguobao/ds-harness-remote)
 
-- **⭐ 星标：** 2,591
+- **⭐ 星标：** 5,178
 - **语言：** TypeScript
 - **描述：** 基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)
-- **标签：** `remote-access`, `p2p`, `encryption`
-- **推荐理由：** 低延迟端到端加密P2P远程访问DSH工作区。
+- **标签：** `remote-access`, `p2p`, `infrastructure`
+- **推荐理由：** 提供加密的远程工作区访问
 
 ---
 
-### [Alice-Marx/dsh-model-router](https://github.com/Alice-Marx/dsh-model-router)
+### [AdamPlatin123/dsh-plugin-radar](https://github.com/AdamPlatin123/dsh-plugin-radar)
 
-- **⭐ 星标：** 954
-- **语言：** JavaScript
-- **描述：** Model Router and Bot plugin for DeepSeek Harness
-- **标签：** `model-routing`, `infrastructure`, `multi-model`
-- **推荐理由：** 智能模型路由插件，支持多模型调度与Bot管理
-
----
-
-### [yyh-001/DSH-X](https://github.com/yyh-001/DSH-X)
-
-- **⭐ 星标：** 779
-- **语言：** JavaScript
-- **描述：** DeepSeek Harness 启动器：启动项与多实例，版本、插件、整合包、MCP 和技能管理。A DeepSeek Harness launcher: launch entries, multiple instances, versions, plugins, modpacks, MCP and skills.
-- **标签：** `launcher`, `electron`, `multi-instance`
-- **推荐理由：** 跨平台启动器，支持多实例、插件及MCP统一管理
-
----
-
-### [LivXue/dsh-plugin-shop](https://github.com/LivXue/dsh-plugin-shop)
-
-- **⭐ 星标：** 663
-- **语言：** TypeScript
-- **描述：** The most comprehensive DeepSeek Harness plugin market — refreshed daily, sourced across the Internet, reviewed before publishing.
-- **标签：** `plugin-market`, `marketplace`, `community`
-- **推荐理由：** 最全面的日更新插件市场，每款插件预先审核
+- **⭐ 星标：** 1,506
+- **语言：** Python
+- **描述：** DSH Plugin Radar — open-source ecosystem radar for DeepSeek Harness plugins: continuous discovery (21k+ candidates), k8s runtime validation (13k+ tests), 15-min snapshots; the catalog is a generated artifact — 开源 DSH 插件生态雷达：持续发现 2.1 万+ 候选、k8s 运行级实测 1.3 万+、15 分钟快照；插件目录为自动生成的产物
+- **标签：** `registry`, `validation`, `ecosystem`
+- **推荐理由：** 发现并验证 DSH 插件生态
 
 ---
 
 ### [V1ki/dsh-plugin-subscriptions](https://github.com/V1ki/dsh-plugin-subscriptions)
 
-- **⭐ 星标：** 592
+- **⭐ 星标：** 686
 - **语言：** TypeScript
 - **描述：** Use ChatGPT (Codex), Claude, and Grok (X Premium) subscriptions as DeepSeek Harness LLM providers — OAuth login in the web UI, no API keys
-- **标签：** `oauth`, `subscription`, `llm-provider`
-- **推荐理由：** 通过OAuth桥接使用现有订阅账号作为LLM提供者
+- **标签：** `oauth`, `llm`, `providers`
+- **推荐理由：** 通过 OAuth 接入订阅制模型供应商
 
 ---
 
-### [Nagi-ovo/dsh-find-plugins](https://github.com/Nagi-ovo/dsh-find-plugins)
+### [dshplugin/dsh-plugin-hub](https://github.com/dshplugin/dsh-plugin-hub)
 
-- **⭐ 星标：** 183
-- **语言：** JavaScript
-- **描述：** 帮 DSH 搜索、安装并验证插件的 Skill｜A DSH skill that finds, installs, and verifies GitHub plugins
-- **标签：** `plugin-discovery`, `utility`, `automation`
-- **推荐理由：** 自动化从GitHub搜索安装并验证DSH插件
-
----
-
-### [PKUfudawei/dsh-capability-menu](https://github.com/PKUfudawei/dsh-capability-menu)
-
-- **⭐ 星标：** 122
+- **⭐ 星标：** 618
 - **语言：** TypeScript
-- **描述：** 管理 DeepSeek Harness 中工具与技能的暴露策略，支持按需检索与调用。Manage tool and skill exposure in DeepSeek Harness with on-demand discovery and invocation. 
-- **标签：** `mcp`, `skills`, `tool-management`
-- **推荐理由：** 管理DSH中工具与技能的按需暴露策略，灵活可控。
+- **描述：** DSH Plugin 插件市场 - DeepSeek Harness Plugin Market (DSH) 下载与安装 · 插件大全
+- **标签：** `marketplace`, `plugins`, `community`
+- **推荐理由：** 发现并安装插件的插件市场
 
 ---
 
-### [2026heshao/dsh-armory](https://github.com/2026heshao/dsh-armory)
+### [LivXue/dsh-plugin-shop](https://github.com/LivXue/dsh-plugin-shop)
 
-- **⭐ 星标：** 109
-- **语言：** JavaScript
-- **描述：** All-in-one board for DeepSeek Harness: MCP manager + Skills + WorkBuddy experts (attach/switch/detach any time) + tool-usage tailor + three direct markets (WorkBuddy connectors, SkillHub 190k+ skills) with one-click install · DSH 一体化看板：MCP/技能/专家随时挂换/工具账本/三大市场直连安装
-- **标签：** `dashboard`, `mcp`, `plugin-manager`
-- **推荐理由：** 一站式管理面板，集成MCP、技能和市场于一体。
-
----
-
-### [Max-Samson/dsh-usage-chart](https://github.com/Max-Samson/dsh-usage-chart)
-
-- **⭐ 星标：** 9
+- **⭐ 星标：** 614
 - **语言：** TypeScript
-- **描述：** A DeepSeek Harness Web plugin for real-time Token usage, cost estimates, per-round charts, and DeepSeek API balance.
-- **标签：** `visualization`, `token-usage`, `cost`
-- **推荐理由：** 实时Token用量追踪与API余额显示
+- **描述：** The most comprehensive DeepSeek Harness plugin market — refreshed daily, sourced across the Internet, reviewed before publishing.
+- **标签：** `marketplace`, `catalog`, `plugins`
+- **推荐理由：** 维护全面更新的插件目录
+
+---
+
+### [Dominic789654/awesome-deepseek-harness](https://github.com/Dominic789654/awesome-deepseek-harness)
+
+- **⭐ 星标：** 470
+- **语言：** Python
+- **描述：** A curated list of plugins, skills, MCP servers, patch/profile layers, orchestrators & UIs for DeepSeek Harness (DSH). Visualization · PPT · Coding · Agents · Loops (auto-research) and more. #dsh
+- **标签：** `awesome-list`, `catalog`, `ecosystem`
+- **推荐理由：** 汇总 DSH 插件、技能与工具
+
+---
+
+### [polang233/dsh-plugin-index](https://github.com/polang233/dsh-plugin-index)
+
+- **⭐ 星标：** 466
+- **语言：** JavaScript
+- **描述：** Open Plugin Market — Community plugin index for DeepSeek Harness (DSH).  照顾小开发者的插件索引、插件市场、开放插件市场
+- **标签：** `marketplace`, `plugin-index`, `community`
+- **推荐理由：** 提供开放社区插件市场索引
+
+---
+
+### [xiajiajun516/dsh-config-manager](https://github.com/xiajiajun516/dsh-config-manager)
+
+- **⭐ 星标：** 463
+- **语言：** TypeScript
+- **描述：** DeepSeek Harness (DSH) backup & restore plugin — export, import, migrate and sync your complete DSH configuration, plugins, MCP servers, skills and workspace. One-click migration to another machine.
+- **标签：** `backup`, `config`, `migration`
+- **推荐理由：** 备份、迁移与恢复 DSH 配置
+
+---
+
+### [leenkcool/Blue-Whale-Harness](https://github.com/leenkcool/Blue-Whale-Harness)
+
+- **⭐ 星标：** 213
+- **语言：** HTML
+- **描述：** 🐋 DeepSeek Harness 插件总目录 · The catalog of DSH plugins：1958 个仓库 / 1819 个真插件（Skills · MCP · Tools · UI · Orchestration），中英文搜索、分类筛选、STAR 排序 → leenkcool.github.io
+- **标签：** `catalog`, `directory`, `ecosystem`
+- **推荐理由：** 汇总 DSH 插件、技能、MCP 与界面
+
+---
+
+### [Alex-Yanggg/awesome-DSH-plugin](https://github.com/Alex-Yanggg/awesome-DSH-plugin)
+
+- **⭐ 星标：** 105
+- **语言：** Python
+- **描述：** A meticulously curated list of useful plugins, extensions, tools and development resources built for DSH, covering productivity enhancement, functional expansion, debugging utilities and custom development modules.
+- **标签：** `directory`, `plugins`, `dsh`
+- **推荐理由：** 全面收录DSH插件与开发资源。
+
+---
+
+### [like-study1/Oh-My-DSH](https://github.com/like-study1/Oh-My-DSH)
+
+- **⭐ 星标：** 105
+- **语言：** Python
+- **描述：** 🐳 DeepSeek Harness 插件聚合社区 — 自动同步 dsh-plugin 生态 · 精选目录 · 每 4 小时自动维护 | Oh-My-DSH: a community-maintained catalog of DeepSeek Harness plugins, auto-synced from the dsh-plugin topic
+- **标签：** `catalog`, `registry`, `dsh`
+- **推荐理由：** 自动维护的社区插件目录。
+
+---
+
+### [web-casa/Awesome-DeepSeek-Harness-Plugins](https://github.com/web-casa/Awesome-DeepSeek-Harness-Plugins)
+
+- **⭐ 星标：** 105
+- **语言：** JavaScript
+- **描述：** Awesome DSH Cordis Plugins — the official, auto-generated list of DeepSeek Harness Cordis plugins, curated by cordis.run 由 cordis.run 精选维护的 DeepSeek Harness Cordis 插件官方自动生成列表。
+- **标签：** `catalog`, `cordis`, `plugins`
+- **推荐理由：** 官方自动生成的DSH插件目录。
+
+---
+
+### [kejixiaoliang/awesome-dsh-plugins](https://github.com/kejixiaoliang/awesome-dsh-plugins)
+
+- **⭐ 星标：** 98
+- **语言：** JavaScript
+- **描述：** DeepSeek Harness (DSH) 插件精选目录 — 14 类 280+ 个社区插件，覆盖 MCP / Skill / TUI / 多 Agent / 上下文记忆 / UI 皮肤，点链接直达仓库。Curated directory of dsh plugins for DeepSeek Harness.
+- **标签：** `catalog`, `plugins`, `registry`
+- **推荐理由：** 按14类精选收录DSH插件。
+
+---
+
+### [songoao25/dsh-chatgpt-sub](https://github.com/songoao25/dsh-chatgpt-sub)
+
+- **⭐ 星标：** 61
+- **语言：** JavaScript
+- **描述：** ChatGPT Subscription - a DeepSeek Harness plugin: bind your ChatGPT account via official OAuth and chat with ChatGPT models inside DSH, using your Plus/Pro subscription quota
+- **标签：** `oauth`, `chatgpt`, `subscription`
+- **推荐理由：** 通过OAuth连接ChatGPT订阅与DSH。
+
+---
+
+### [dshworks/awesome-dsh-plugins](https://github.com/dshworks/awesome-dsh-plugins)
+
+- **⭐ 星标：** 39
+- **语言：** JavaScript
+- **描述：** Spam-filtered, open-data registry of DeepSeek Harness (dsh) plugins, bundles, and skills. 
+- **标签：** `registry`, `plugins`, `open-data`
+- **推荐理由：** 过滤垃圾信息的DSH开放插件注册表。
+
+---
+
+### [GordenSun/awesome-dsh-plugins](https://github.com/GordenSun/awesome-dsh-plugins)
+
+- **⭐ 星标：** 37
+- **语言：** Unknown
+- **描述：** 好用的DeepSeek Harness插件集合
+- **标签：** `directory`, `plugins`, `deepseek-harness`
+- **推荐理由：** 实用DSH插件社区合集。
+
+---
+
+### [billLiao/awesome-dsh-plugin](https://github.com/billLiao/awesome-dsh-plugin)
+
+- **⭐ 星标：** 30
+- **语言：** HTML
+- **描述：** A curated list of plugins for DeepSeek Harness (dsh) — 精选 DeepSeek Harness 插件列表
+- **标签：** `catalog`, `curated-list`, `dsh`
+- **推荐理由：** 精选双语DSH插件列表。
+
+---
+
+### [diegosouzapw/awesome-omni-dsh-plugins](https://github.com/diegosouzapw/awesome-omni-dsh-plugins)
+
+- **⭐ 星标：** 23
+- **语言：** TypeScript
+- **描述：** Unofficial community catalog for DeepSeek Harness plugins.
+- **标签：** `catalog`, `community`, `plugins`
+- **推荐理由：** 非官方DSH社区插件目录。
+
+---
+
+### [Anil-matcha/awesome-dsh-plugin](https://github.com/Anil-matcha/awesome-dsh-plugin)
+
+- **⭐ 星标：** 22
+- **语言：** Python
+- **描述：** A curated list of plugins for DeepSeek Harness (dsh) - DeepSeek Harness plugin ecosystem
+- **标签：** `catalog`, `ecosystem`, `plugins`
+- **推荐理由：** 精选DSH生态插件目录。
 
 ---
 
@@ -203,8 +263,18 @@
 - **⭐ 星标：** 5
 - **语言：** TypeScript
 - **描述：** 致力于解决各插件之间也与版本之间可能存在的冲突问题并提供解决方案
-- **标签：** `debug`, `conflict-resolution`, `utility`
-- **推荐理由：** 自动检测并解决插件间版本冲突
+- **标签：** `diagnostics`, `compatibility`, `conflicts`
+- **推荐理由：** 检测插件与版本冲突并提供修复
+
+---
+
+### [realguan/dsh-plugin-market](https://github.com/realguan/dsh-plugin-market)
+
+- **⭐ 星标：** 3
+- **语言：** JavaScript
+- **描述：** DSH plugin market index generated from awesome-dsh-plugin, served over jsDelivr
+- **标签：** `plugin-index`, `market`, `jsdelivr`
+- **推荐理由：** 索引并提供DSH插件列表。
 
 ---
 
