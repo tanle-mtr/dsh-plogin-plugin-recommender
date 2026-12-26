@@ -10,7 +10,7 @@
 
 ### [volcengine/OpenViking](https://github.com/volcengine/OpenViking)
 
-- **⭐ 星标：** 44,099
+- **⭐ 星标：** 44,102
 - **语言：** Python
 - **描述：** Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.
 - **标签：** `memory`, `rag`, `context`
@@ -20,7 +20,7 @@
 
 ### [Tencent/WeKnora](https://github.com/Tencent/WeKnora)
 
-- **⭐ 星标：** 40,034
+- **⭐ 星标：** 40,037
 - **语言：** Go
 - **描述：** Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.
 - **标签：** `knowledge-base`, `rag`, `documents`
@@ -30,7 +30,7 @@
 
 ### [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)
 
-- **⭐ 星标：** 31,117
+- **⭐ 星标：** 31,119
 - **语言：** TypeScript
 - **描述：** #1 Persistent memory for AI coding agents based on real-world benchmarks
 - **标签：** `memory`, `coding-agent`, `persistence`
@@ -40,7 +40,7 @@
 
 ### [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS)
 
-- **⭐ 星标：** 14,199
+- **⭐ 星标：** 14,202
 - **语言：** Python
 - **描述：** Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, OpenClaw, Hermes, and DeepSeek Harness.
 - **标签：** `Memory`, `Agent`, `Local-First`
@@ -50,7 +50,7 @@
 
 ### [MemTensor/MemOS](https://github.com/MemTensor/MemOS)
 
-- **⭐ 星标：** 12,706
+- **⭐ 星标：** 12,707
 - **语言：** TypeScript
 - **描述：** Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support.
 - **标签：** `Memory`, `Retrieval`, `Long-Term`
