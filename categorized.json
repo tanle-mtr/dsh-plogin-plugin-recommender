@@ -2,7 +2,7 @@
   {
     "name": "morluto/rea",
     "url": "https://github.com/morluto/rea",
-    "stars": 511609,
+    "stars": 511718,
     "language": "TypeScript",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
     "category": "Utilities & Infrastructure",
@@ -17,7 +17,7 @@
   {
     "name": "deepseek-ai/deepseek-harness",
     "url": "https://github.com/deepseek-ai/deepseek-harness",
-    "stars": 300699,
+    "stars": 300727,
     "language": "TypeScript",
     "description": "DeepSeek Harness: Everything is a Plugin.",
     "category": "Coding Agents & Harness Tools",
@@ -32,7 +32,7 @@
   {
     "name": "tt-a1i/archify",
     "url": "https://github.com/tt-a1i/archify",
-    "stars": 114363,
+    "stars": 114404,
     "language": "JavaScript",
     "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
     "category": "Visual & Design",
@@ -47,7 +47,7 @@
   {
     "name": "nexu-io/open-design",
     "url": "https://github.com/nexu-io/open-design",
-    "stars": 113625,
+    "stars": 113642,
     "language": "TypeScript",
     "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
     "category": "Visual & Design",
@@ -62,9 +62,9 @@
   {
     "name": "Ebony-Vinyl/dsh-our-free-model",
     "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-    "stars": 102134,
+    "stars": 102153,
     "language": "JavaScript",
-    "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
+    "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多��号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
     "category": "UI & Desktop Extensions",
     "recommendation": "Desktop AI gateway for routing multiple models.",
     "recommendation_zh": "用于路由多种模型的桌面 AI 网关",
@@ -77,7 +77,7 @@
   {
     "name": "mvanhorn/last30days-skill",
     "url": "https://github.com/mvanhorn/last30days-skill",
-    "stars": 87804,
+    "stars": 87852,
     "language": "Python",
     "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
     "category": "Research & Analysis",
@@ -92,7 +92,7 @@
   {
     "name": "ccch1mneyyy/dsh-Go",
     "url": "https://github.com/ccch1mneyyy/dsh-Go",
-    "stars": 79798,
+    "stars": 79901,
     "language": "Dart",
     "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
     "category": "Coding Agents & Harness Tools",
@@ -107,7 +107,7 @@
   {
     "name": "tw93/Mole",
     "url": "https://github.com/tw93/Mole",
-    "stars": 79131,
+    "stars": 79146,
     "language": "Shell",
     "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
     "category": "Utilities & Infrastructure",
@@ -122,7 +122,7 @@
   {
     "name": "zhayujie/CowAgent",
     "url": "https://github.com/zhayujie/CowAgent",
-    "stars": 48522,
+    "stars": 48524,
     "language": "Python",
     "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
     "category": "Coding Agents & Harness Tools",
@@ -137,7 +137,7 @@
   {
     "name": "reactive-resume/reactive-resume",
     "url": "https://github.com/reactive-resume/reactive-resume",
-    "stars": 46974,
+    "stars": 46978,
     "language": "TypeScript",
     "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!",
     "category": "UI & Desktop Extensions",
@@ -152,7 +152,7 @@
   {
     "name": "volcengine/OpenViking",
     "url": "https://github.com/volcengine/OpenViking",
-    "stars": 44121,
+    "stars": 44125,
     "language": "Python",
     "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
     "category": "Memory & Knowledge (RAG)",
@@ -167,7 +167,7 @@
   {
     "name": "alchaincyf/nuwa-skill",
     "url": "https://github.com/alchaincyf/nuwa-skill",
-    "stars": 41304,
+    "stars": 41309,
     "language": "Python",
     "description": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
     "category": "Agent Skills & Workflows",
@@ -182,7 +182,7 @@
   {
     "name": "Tencent/WeKnora",
     "url": "https://github.com/Tencent/WeKnora",
-    "stars": 40067,
+    "stars": 40068,
     "language": "Go",
     "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
     "category": "Memory & Knowledge (RAG)",
@@ -197,7 +197,7 @@
   {
     "name": "anywhere-labs/dsh-desktop",
     "url": "https://github.com/anywhere-labs/dsh-desktop",
-    "stars": 38260,
+    "stars": 38264,
     "language": "TypeScript",
     "description": "为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。",
     "category": "UI & Desktop Extensions",
@@ -227,7 +227,7 @@
   {
     "name": "freestylefly/awesome-gpt-image-2",
     "url": "https://github.com/freestylefly/awesome-gpt-image-2",
-    "stars": 36942,
+    "stars": 36946,
     "language": "JavaScript",
     "description": "Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。",
     "category": "Visual & Design",
@@ -257,7 +257,7 @@
   {
     "name": "alchaincyf/huashu-design",
     "url": "https://github.com/alchaincyf/huashu-design",
-    "stars": 32870,
+    "stars": 32874,
     "language": "HTML",
     "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
     "category": "Visual & Design",
@@ -272,7 +272,7 @@
   {
     "name": "yikart/AiToEarn",
     "url": "https://github.com/yikart/AiToEarn",
-    "stars": 31216,
+    "stars": 31223,
     "language": "TypeScript",
     "description": "Let's use AI to Earn!",
     "category": "Communication & Social",
@@ -287,7 +287,7 @@
   {
     "name": "rohitg00/agentmemory",
     "url": "https://github.com/rohitg00/agentmemory",
-    "stars": 31129,
+    "stars": 31133,
     "language": "TypeScript",
     "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
     "category": "Memory & Knowledge (RAG)",
@@ -332,7 +332,7 @@
   {
     "name": "titanwings/distilly",
     "url": "https://github.com/titanwings/distilly",
-    "stars": 27440,
+    "stars": 27441,
     "language": "Python",
     "description": "Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）.",
     "category": "Agent Skills & Workflows",
@@ -347,7 +347,7 @@
   {
     "name": "awesome-dsh-plugin/awesome-dsh-plugin",
     "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
-    "stars": 27146,
+    "stars": 27148,
     "language": "JavaScript",
     "description": "A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表",
     "category": "Utilities & Infrastructure",
@@ -362,7 +362,7 @@
   {
     "name": "nocobase/nocobase",
     "url": "https://github.com/nocobase/nocobase",
-    "stars": 25401,
+    "stars": 25405,
     "language": "TypeScript",
     "description": "NocoBase is the open-source foundation for building business software with AI.  With 30+ built-in enterprise capabilities including authentication, permissions, organization management, and approvals, coding agents ship faster and more reliably.",
     "category": "Utilities & Infrastructure",
@@ -377,7 +377,7 @@
   {
     "name": "liyupi/ai-guide",
     "url": "https://github.com/liyupi/ai-guide",
-    "stars": 23226,
+    "stars": 23228,
     "language": "JavaScript",
     "description": "程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cursor / Claude Code / TRAE / Codex / Copilot）、AI 开发框架教程（Spring AI / LangChain）、AI 产品变现指南，帮你快速掌握 AI 技术，走在时代前沿。本项目为开源文档 aiguide，已升级为鱼皮 AI 导航网站",
     "category": "Research & Analysis",
@@ -392,7 +392,7 @@
   {
     "name": "kingcharleslzy-ai/dsh-purge",
     "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
-    "stars": 22187,
+    "stars": 22199,
     "language": "JavaScript",
     "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
     "category": "Utilities & Infrastructure",
@@ -407,7 +407,7 @@
   {
     "name": "nexu-io/openmotion",
     "url": "https://github.com/nexu-io/openmotion",
-    "stars": 21021,
+    "stars": 21051,
     "language": "TypeScript",
     "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
     "category": "Visual & Design",
@@ -452,7 +452,7 @@
   {
     "name": "dsh-market/dsh-market",
     "url": "https://github.com/dsh-market/dsh-market",
-    "stars": 15534,
+    "stars": 15535,
     "language": "TypeScript",
     "description": "The plugin market inside DeepSeek Harness — browse, search, one-click install · DSH 可视化插件市场",
     "category": "UI & Desktop Extensions",
@@ -467,7 +467,7 @@
   {
     "name": "kunkundi/crossdesk",
     "url": "https://github.com/kunkundi/crossdesk",
-    "stars": 14926,
+    "stars": 14929,
     "language": "C++",
     "description": "A lightweight, cross-platform remote desktop software with support for Web Client access",
     "category": "UI & Desktop Extensions",
@@ -482,7 +482,7 @@
   {
     "name": "EverMind-AI/EverOS",
     "url": "https://github.com/EverMind-AI/EverOS",
-    "stars": 14210,
+    "stars": 14211,
     "language": "Python",
     "description": "Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, OpenClaw, Hermes, and DeepSeek Harness.",
     "category": "Memory & Knowledge (RAG)",
@@ -497,7 +497,7 @@
   {
     "name": "dataelement/bisheng",
     "url": "https://github.com/dataelement/bisheng",
-    "stars": 12731,
+    "stars": 12730,
     "language": "Python",
     "description": "BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management, desktop agent integration, and vibecoding app hosting with unified model management, evaluation, observability, access control, and enterprise administration.",
     "category": "Agent Skills & Workflows",
@@ -512,7 +512,7 @@
   {
     "name": "MemTensor/MemOS",
     "url": "https://github.com/MemTensor/MemOS",
-    "stars": 12711,
+    "stars": 12712,
     "language": "TypeScript",
     "description": "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support.",
     "category": "Memory & Knowledge (RAG)",
@@ -527,7 +527,7 @@
   {
     "name": "superdesigndev/treg",
     "url": "https://github.com/superdesigndev/treg",
-    "stars": 11310,
+    "stars": 11314,
     "language": "Python",
     "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
     "category": "MCP Servers & Tools",
@@ -542,7 +542,7 @@
   {
     "name": "Tencent/BrowserSkill",
     "url": "https://github.com/Tencent/BrowserSkill",
-    "stars": 11243,
+    "stars": 11244,
     "language": "TypeScript",
     "description": "Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.",
     "category": "Browser & Web Automation",
@@ -557,7 +557,7 @@
   {
     "name": "Fei-Craft/DS-Bot",
     "url": "https://github.com/Fei-Craft/DS-Bot",
-    "stars": 11055,
+    "stars": 11056,
     "language": "JavaScript",
     "description": "A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.",
     "category": "Communication & Social",
@@ -572,7 +572,7 @@
   {
     "name": "elysia395/dsh-wallpaper-engine",
     "url": "https://github.com/elysia395/dsh-wallpaper-engine",
-    "stars": 10911,
+    "stars": 10916,
     "language": "JavaScript",
     "description": "把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面：场景壁纸由内置 MIT 开源引擎 WebWallGL 实时 WebGL 渲染（粒子 / puppet 骨骼 / SceneScript / 音频反应 / 鼠标交互），失败自动降级内嵌 MP4 与场景静态帧；Web 壁纸严格沙箱 + WE API；iOS 风格液态玻璃 UI 高度自定义，遮挡暂停省电、ffmpeg 帧率上限转码、系统音频频谱与 Now Playing、自定义上传与自动轮播；设置存宿主端，对 agent 零 token 开销。Windows / macOS / Linux 三平台原生（同一个包、同一条命令）。",
     "category": "Themes & Skins",
@@ -602,7 +602,7 @@
   {
     "name": "anbeime/skill",
     "url": "https://github.com/anbeime/skill",
-    "stars": 10791,
+    "stars": 10792,
     "language": "Python",
     "description": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.",
     "category": "Agent Skills & Workflows",
@@ -617,7 +617,7 @@
   {
     "name": "DeadInternetStudios/100x-engineer-skill",
     "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-    "stars": 10085,
+    "stars": 10122,
     "language": "JavaScript",
     "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
     "category": "Agent Skills & Workflows",
@@ -647,7 +647,7 @@
   {
     "name": "plastic-labs/honcho",
     "url": "https://github.com/plastic-labs/honcho",
-    "stars": 8611,
+    "stars": 8614,
     "language": "Python",
     "description": " Memory library for building stateful agents",
     "category": "Memory & Knowledge (RAG)",
@@ -692,7 +692,7 @@
   {
     "name": "ZSeven-W/op-studio",
     "url": "https://github.com/ZSeven-W/op-studio",
-    "stars": 8081,
+    "stars": 8086,
     "language": "Rust",
     "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
     "category": "Visual & Design",
@@ -722,7 +722,7 @@
   {
     "name": "Devin-AXIS/iPolloWork",
     "url": "https://github.com/Devin-AXIS/iPolloWork",
-    "stars": 7595,
+    "stars": 7598,
     "language": "TypeScript",
     "description": "An enterprise collaboration platform for people and multi-agent teams, built on the open-source DeepSeek Harness. Shared projects, plugins and Skills, integrated messaging, and editable code, documents, presentations, design, websites and video.",
     "category": "Communication & Social",
@@ -754,7 +754,7 @@
     "url": "https://github.com/PC2005-cloud/dsh-pet",
     "stars": 7441,
     "language": "TypeScript",
-    "description": "DSH 桌面宠物：一行命令装好即用的透明动画小桌宠，支持多开、大小位置随心配置；还内置 DIY 素材链���能用 AI 视频自造专属宠物",
+    "description": "DSH 桌面宠物：一行命令装好即用的透明动画小桌宠，支持多开、大小位置随心配置；还内置 DIY 素材链，能用 AI 视频自造专属宠物",
     "category": "UI & Desktop Extensions",
     "recommendation": "Adds a configurable animated desktop pet.",
     "recommendation_zh": "添加可定制的桌面动态宠物",
@@ -767,7 +767,7 @@
   {
     "name": "QingYunA/answer-me-with-html",
     "url": "https://github.com/QingYunA/answer-me-with-html",
-    "stars": 7126,
+    "stars": 7127,
     "language": "JavaScript",
     "description": "Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。",
     "category": "Agent Skills & Workflows",
@@ -782,7 +782,7 @@
   {
     "name": "netease-youdao/LobsterAI",
     "url": "https://github.com/netease-youdao/LobsterAI",
-    "stars": 7021,
+    "stars": 7022,
     "language": "TypeScript",
     "description": "Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.",
     "category": "UI & Desktop Extensions",
@@ -799,7 +799,7 @@
     "url": "https://github.com/vinvcn/mattpocock-skills-zh-CN",
     "stars": 6931,
     "language": "JavaScript",
-    "description": "Matt Pocock skills 的简体中文本地化：人工审核��一次更新，定期同步上游，支持 Claude、Codex 和 DSH 插件。",
+    "description": "Matt Pocock skills 的简体中文本地化：人工审核每一次更新，定期同步上游，支持 Claude、Codex 和 DSH 插件。",
     "category": "Agent Skills & Workflows",
     "recommendation": "Localized skills for agents and developers.",
     "recommendation_zh": "面向开发者的中文本地化技能集",
@@ -827,7 +827,7 @@
   {
     "name": "bowenliang123/dsh-context",
     "url": "https://github.com/bowenliang123/dsh-context",
-    "stars": 5785,
+    "stars": 5786,
     "language": "TypeScript",
     "description": "DeepSeek Harness officially recommended - a context insight plugin, for context composition, evolution and Multi-Agent collaboration. DeepSeek Harness官方推荐的上下文洞察插件，透视上下文组成与演进，以及多Agent 协作与通讯。",
     "category": "Coding Agents & Harness Tools",
@@ -844,7 +844,7 @@
     "url": "https://github.com/liguobao/ds-harness-remote",
     "stars": 5234,
     "language": "TypeScript",
-    "description": "基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX��Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)",
+    "description": "基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)",
     "category": "Utilities & Infrastructure",
     "recommendation": "Provides encrypted remote workspace access.",
     "recommendation_zh": "提供加密的远程工作区访问",
@@ -857,7 +857,7 @@
   {
     "name": "liustack/modlens",
     "url": "https://github.com/liustack/modlens",
-    "stars": 5226,
+    "stars": 5225,
     "language": "TypeScript",
     "description": "The first vision plugin for DeepSeek Harness, and the vision bridge for every text-only coding agent. Paste an image, get structured JSON evidence (OCR, layout, semantics). | 全网最强 DeepSeek Harness 外挂视觉插件，为 DeepSeek、GLM 等纯文本模型外挂视觉能力，粘贴图片即得结构化 JSON 证据（OCR、版面、语义）。",
     "category": "MCP Servers & Tools",
@@ -872,7 +872,7 @@
   {
     "name": "Ebony-Vinyl/EAC-Desktop",
     "url": "https://github.com/Ebony-Vinyl/EAC-Desktop",
-    "stars": 4133,
+    "stars": 4134,
     "language": "JavaScript",
     "description": "Embracing All Creation (Desktop) — Dedicated to the Harmonious Coexistence of Hundreds of DSH Plugins / 揽尽万象（桌面版） —— 致力于让数百个DSH插件和谐共存",
     "category": "UI & Desktop Extensions",
@@ -947,7 +947,7 @@
   {
     "name": "Devin-AXIS/deepseek-design",
     "url": "https://github.com/Devin-AXIS/deepseek-design",
-    "stars": 2367,
+    "stars": 2368,
     "language": "HTML",
     "description": "Independent native Design (including PPT) and Video plugins for DeepSeek Harness.",
     "category": "Visual & Design",
@@ -977,7 +977,7 @@
   {
     "name": "yexi-by/dsh-unrestricted",
     "url": "https://github.com/yexi-by/dsh-unrestricted",
-    "stars": 1807,
+    "stars": 1811,
     "language": "JavaScript",
     "description": "DeepSeek Harness 提示词破限插件：通过系统提示词解除模型回答限制，深度适配 Web 与桌面端多模式及工具调用",
     "category": "Agent Skills & Workflows",
@@ -1037,7 +1037,7 @@
   {
     "name": "hashgraph-online/awesome-ai-plugins",
     "url": "https://github.com/hashgraph-online/awesome-ai-plugins",
-    "stars": 1352,
+    "stars": 1354,
     "language": "Python",
     "description": "A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCodek DSH, Kimi and More. https://hol.org/plugins",
     "category": "Utilities & Infrastructure",
@@ -1127,7 +1127,7 @@
   {
     "name": "WNLUO/dsh-mobile-plugin",
     "url": "https://github.com/WNLUO/dsh-mobile-plugin",
-    "stars": 1129,
+    "stars": 1130,
     "language": "JavaScript",
     "description": "AI-HUB for DeepSeek Harness: iOS/Android client with mobile API (/api/mobile/v1), outbound relay tunnel, LAN pairing, headless host. 手机远程操控 DSH：看会话、发消息、点审批、管文件，无需公网 IP。",
     "category": "UI & Desktop Extensions",
@@ -1264,7 +1264,7 @@
     "url": "https://github.com/Awesome-AI-Pedia/Awesome-AI-Pedia",
     "stars": 830,
     "language": "Python",
-    "description": "🔥🔥🔥AI skills大全 mcp ai知识库 Agent 全维度 AI 资源百科，DSH插件 收录大模��、智能 Agent、RAG 检索增强、多模态、MLOps、AI 应用工具、AI面试集、Vibe coding 大全、零基础学习路线，持续更新前沿 AI 开源项目，开发者一站式 AI 导航库",
+    "description": "🔥🔥🔥AI skills大全 mcp ai知识库 Agent 全维度 AI 资源百科，DSH插件 收录大模型、智能 Agent、RAG 检索增强、多模态、MLOps、AI 应用工具、AI面试集、Vibe coding 大全、零基础学习路线，持续更新前沿 AI 开源项目，开发者一站式 AI 导航库",
     "category": "Memory & Knowledge (RAG)",
     "recommendation": "Curates a searchable AI knowledge library.",
     "recommendation_zh": "整理可检索的 AI 知识资源库",
@@ -1322,7 +1322,7 @@
   {
     "name": "oxbshw/watch-skill",
     "url": "https://github.com/oxbshw/watch-skill",
-    "stars": 712,
+    "stars": 713,
     "language": "Python",
     "description": "Give AI agents eyes, ears, and verifiable results. Watch Skill turns video, audio and screen activity into searchable, timestamped evidence and proves work with deterministic contracts, not model opinion. DeepWatch is the agent workspace built on DeepSeek Harness. Python + npm, MCP, CLI, REST, Web.",
     "category": "Agent Skills & Workflows",
@@ -1382,7 +1382,7 @@
   {
     "name": "yyh-001/dsh-meme",
     "url": "https://github.com/yyh-001/dsh-meme",
-    "stars": 627,
+    "stars": 628,
     "language": "JavaScript",
     "description": "DeepSeek Harness 表情包插件：输入框一键发图、文字 token 斗图、情绪主动发图、AI 自动学图，图库市场一键安装。 · Meme/sticker plugin for DeepSeek Harness: one-click picker in the composer, text-token memes, mood-driven sending, AI learns your images, marketplace packs.",
     "category": "Communication & Social",
@@ -1579,7 +1579,7 @@
     "url": "https://github.com/FeatherHunter/dsh-mattpocock-skills-deck",
     "stars": 488,
     "language": "TypeScript",
-    "description": "🌹安��即自带mattpocock/skills v1.3.2的27个工程与效率技能，无需手动装技能。520亿token打造本插件，在原始技能之上提供10倍的开发效率，也能帮助新手更快上手该技能套件。支持 GitHub 与 GitLab 的 issue；本地 Markdown 为预览版。感谢您的使用和支持💗",
+    "description": "🌹安装即自带mattpocock/skills v1.3.2的27个工程与效率技能，无需手动装技能。520亿token打造本插件，在原始技能之上提供10倍的开发效率，也能帮助新手更快上手该技能套件。支持 GitHub 与 GitLab 的 issue；本地 Markdown 为预览版。感谢您的使用和支持💗",
     "category": "Agent Skills & Workflows",
     "recommendation": "Bundled engineering skills improve agent workflows.",
     "recommendation_zh": "内置工程技能提升开发效率",
@@ -1880,7 +1880,7 @@
     "url": "https://github.com/leenkcool/Blue-Whale-Harness",
     "stars": 212,
     "language": "HTML",
-    "description": "🐋 DeepSeek Harness 插件总目录 · The catalog of DSH plugins：1958 个仓库 / 1819 个真插件（Skills · MCP · Tools · UI · Orchestration），中英文搜索、分类筛选、STAR 排序 → leenkcool.github.io",
+    "description": "🐋 DeepSeek Harness 插件总���录 · The catalog of DSH plugins：1958 个仓库 / 1819 个真插件（Skills · MCP · Tools · UI · Orchestration），中英文搜索、分类筛选、STAR 排序 → leenkcool.github.io",
     "category": "Utilities & Infrastructure",
     "recommendation": "Catalogs DSH plugins, skills, MCP tools, and UIs.",
     "recommendation_zh": "汇总 DSH 插件、技能、MCP 与界面",
@@ -2118,7 +2118,7 @@
   {
     "name": "bruc3van/dsh-market-pro",
     "url": "https://github.com/bruc3van/dsh-market-pro",
-    "stars": 142,
+    "stars": 143,
     "language": "TypeScript",
     "description": "DSH（DeepSeek Harness）AI 原生插件市场：30,000+ 核实插件、500 精选技能与 500 精选 MCP，内置 /market-pro AI 选型与安全审查。Agent-native DSH plugin market (plugins, skills & MCP) for DeepSeek Harness.",
     "category": "MCP Servers & Tools",
@@ -2926,21 +2926,6 @@
     ]
   },
   {
-    "name": "seolhw/dsh-guild",
-    "url": "https://github.com/seolhw/dsh-guild",
-    "stars": 5,
-    "language": "JavaScript",
-    "description": "把「社区」装进 DSH：一个类 Discord 的社区插件 —— 在 DeepSeek Harness 面板内实时聊天、@ 提醒、贴图传文件、管理成员与权限。",
-    "category": "Communication & Social",
-    "recommendation": "Adds Discord-style community chat inside DSH.",
-    "recommendation_zh": "在 DSH 内提供社区聊天",
-    "tags": [
-      "community",
-      "chat",
-      "social"
-    ]
-  },
-  {
     "name": "white-sand-grand/dsh-plugin-doctor",
     "url": "https://github.com/white-sand-grand/dsh-plugin-doctor",
     "stars": 5,
@@ -2953,6 +2938,21 @@
       "diagnostics",
       "compatibility",
       "conflicts"
+    ]
+  },
+  {
+    "name": "seolhw/dsh-guild",
+    "url": "https://github.com/seolhw/dsh-guild",
+    "stars": 5,
+    "language": "JavaScript",
+    "description": "把「社区」装进 DSH：一个类 Discord 的社区插件 —— 在 DeepSeek Harness 面板内实时聊天、@ 提醒、贴图传文件、管理成员与权限。",
+    "category": "Communication & Social",
+    "recommendation": "Adds Discord-style community chat inside DSH.",
+    "recommendation_zh": "在 DSH 内提供社区聊天",
+    "tags": [
+      "community",
+      "chat",
+      "social"
     ]
   },
   {
