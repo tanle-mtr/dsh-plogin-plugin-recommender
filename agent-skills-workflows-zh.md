@@ -10,7 +10,7 @@
 
 ### [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill)
 
-- **⭐ 星标：** 41,404
+- **⭐ 星标：** 41,415
 - **语言：** Python
 - **描述：** 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.
 - **标签：** `skills`, `persona`, `decision-making`
@@ -20,7 +20,7 @@
 
 ### [walkinglabs/learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering)
 
-- **⭐ 星标：** 27,613
+- **⭐ 星标：** 27,617
 - **语言：** TypeScript
 - **描述：** Harness engineering beginner tutorial, from 0 to 1
 - **标签：** `tutorial`, `harness`, `agents`
@@ -30,7 +30,7 @@
 
 ### [titanwings/distilly](https://github.com/titanwings/distilly)
 
-- **⭐ 星标：** 27,478
+- **⭐ 星标：** 27,482
 - **语言：** Python
 - **描述：** Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）.
 - **标签：** `skills`, `persona`, `agents`
@@ -48,19 +48,9 @@
 
 ---
 
-### [anbeime/skill](https://github.com/anbeime/skill)
-
-- **⭐ 星标：** 10,808
-- **语言：** Python
-- **描述：** 收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量��理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.
-- **标签：** `Skills`, `Marketplace`, `Automation`
-- **推荐理由：** 频繁更新的一站式可安装代理技能商店。
-
----
-
 ### [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)
 
-- **⭐ 星标：** 10,741
+- **⭐ 星标：** 10,835
 - **语言：** JavaScript
 - **描述：** 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
 - **标签：** `Coding Skill`, `Verification`, `Agent`
@@ -68,11 +58,21 @@
 
 ---
 
+### [anbeime/skill](https://github.com/anbeime/skill)
+
+- **⭐ 星标：** 10,809
+- **语言：** Python
+- **描述：** 收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.
+- **标签：** `Skills`, `Marketplace`, `Automation`
+- **推荐理由：** 频繁更新的一站式可安装代理技能商店。
+
+---
+
 ### [lingfengQAQ/webnovel-writer](https://github.com/lingfengQAQ/webnovel-writer)
 
 - **⭐ 星标：** 8,297
 - **语言：** Python
-- **描述：** 长篇网文 AI 辅助创作工作台，本地管理设定、大纲与书稿，防遗忘防幻觉、断更无损恢复，支持百万字级连载。
+- **描述：** 长篇网文 AI 辅助创作工作台，本地管理设定、大纲与书稿，防遗忘防幻觉、断更无损���复，支持百万字级连载。
 - **标签：** `writing`, `chinese-novel`, `ai-assistant`
 - **推荐理由：** 结构化长篇网文写作助手。
 
@@ -80,7 +80,7 @@
 
 ### [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html)
 
-- **⭐ 星标：** 7,138
+- **⭐ 星标：** 7,140
 - **语言：** JavaScript
 - **描述：** Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。
 - **标签：** `agent-skill`, `html`, `explainer`
@@ -110,7 +110,7 @@
 
 ### [Minglink/dsh-jailbreak-workflow](https://github.com/Minglink/dsh-jailbreak-workflow)
 
-- **⭐ 星标：** 3,385
+- **⭐ 星标：** 3,387
 - **语言：** TypeScript
 - **描述：** 可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.
 - **标签：** `workflow`, `red-team`, `llm-security`
@@ -120,7 +120,7 @@
 
 ### [yexi-by/dsh-unrestricted](https://github.com/yexi-by/dsh-unrestricted)
 
-- **⭐ 星标：** 1,825
+- **⭐ 星标：** 1,826
 - **语言：** JavaScript
 - **描述：** DeepSeek Harness 提示词破限插件：通过系统提示词解除模型回答限制，深度适配 Web 与桌面端多模式及工具调用
 - **标签：** `prompt-engineering`, `desktop`, `web`
@@ -130,7 +130,7 @@
 
 ### [op7418/dsh-guizang-design](https://github.com/op7418/dsh-guizang-design)
 
-- **⭐ 星标：** 1,311
+- **⭐ 星标：** 1,313
 - **语言：** HTML
 - **描述：** 歸藏设计 · DeepSeek Harness 插件：网页 PPT、图文卡片、网页排版、去 AI 味四个 skill，一套设计系统；作品库、内容生产工作流、语气档案
 - **标签：** `design-system`, `skills`, `workflow`
@@ -182,7 +182,7 @@
 
 - **⭐ 星标：** 669
 - **语言：** PowerShell
-- **描述：** Complete reverse-skill (88 SKILL.md) as a DeepSeek Harness (dsh) Cordis plugin — reverse engineering, authorized pentesting and security research skill pack.
+- **描述：** Complete reverse-skill (88 SKILL.md) as a DeepSeek Harness (dsh) Cordis plugin �� reverse engineering, authorized pentesting and security research skill pack.
 - **标签：** `reverse-engineering`, `pentest`, `security`
 - **推荐理由：** 逆向工程与安全研究技能包
 
@@ -250,7 +250,7 @@
 
 ### [sandbaseai/sandbase-skills](https://github.com/sandbaseai/sandbase-skills)
 
-- **⭐ 星标：** 214
+- **⭐ 星标：** 215
 - **语言：** Python
 - **描述：** 88 installable open-source Agent Skills for research, social intelligence, marketing, and business workflows—compatible with Codex, Claude Code, Cursor, Gemini CLI, and DeepSeek Harness.
 - **标签：** `skills`, `research`, `marketplace`

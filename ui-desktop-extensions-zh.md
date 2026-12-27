@@ -10,9 +10,9 @@
 
 ### [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)
 
-- **⭐ 星标：** 102,407
+- **⭐ 星标：** 102,417
 - **语言：** JavaScript
-- **描述：** 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，��账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择
+- **描述：** 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，���账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择
 - **标签：** `desktop`, `llm-gateway`, `local-ai`
 - **推荐理由：** 用于路由多种模型的桌面 AI 网关
 
@@ -20,7 +20,7 @@
 
 ### [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)
 
-- **⭐ 星标：** 46,993
+- **⭐ 星标：** 47,001
 - **语言：** TypeScript
 - **描述：** A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!
 - **标签：** `resume`, `web-app`, `privacy`
@@ -30,7 +30,7 @@
 
 ### [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop)
 
-- **⭐ 星标：** 38,292
+- **⭐ 星标：** 38,294
 - **语言：** TypeScript
 - **描述：** 为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。
 - **标签：** `desktop`, `dsh`, `plugins`
@@ -40,7 +40,7 @@
 
 ### [dataelement/dsh-desktop](https://github.com/dataelement/dsh-desktop)
 
-- **⭐ 星标：** 19,191
+- **⭐ 星标：** 19,192
 - **语言：** JavaScript
 - **描述：** DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版
 - **标签：** `Desktop`, `Harness`, `UI`
@@ -50,7 +50,7 @@
 
 ### [YishenTu/claudian](https://github.com/YishenTu/claudian)
 
-- **⭐ 星标：** 16,393
+- **⭐ 星标：** 16,396
 - **语言：** TypeScript
 - **描述：** An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.
 - **标签：** `Obsidian`, `IDE`, `Coding Agent`
@@ -60,7 +60,7 @@
 
 ### [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market)
 
-- **⭐ 星标：** 15,598
+- **⭐ 星标：** 15,599
 - **语言：** TypeScript
 - **描述：** The plugin market inside DeepSeek Harness — browse, search, one-click install · DSH 可视化插件市场
 - **标签：** `Marketplace`, `Plugin`, `DSH`
@@ -70,7 +70,7 @@
 
 ### [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)
 
-- **⭐ 星标：** 14,984
+- **⭐ 星标：** 14,987
 - **语言：** C++
 - **描述：** A lightweight, cross-platform remote desktop software with support for Web Client access
 - **标签：** `Remote Desktop`, `Web`, `Streaming`
@@ -90,7 +90,7 @@
 
 ### [MeteorNOX/DeepSeek-Balance-Whale-Widget](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget)
 
-- **⭐ 星标：** 7,767
+- **⭐ 星标：** 7,768
 - **语言：** JavaScript
 - **描述：** DeepSeek Harness（DSH）一只住在 DSH 界面右下角的小鲸鱼娘，帮你盯着DeepSeek账户余额。QQ弹弹，支持拖拽吸附、左吸附翻转、数字滚动动画，随界面自动启用，建议直接喊来你的dsh安装
 - **标签：** `Widget`, `Desktop`, `Balance`
@@ -100,7 +100,7 @@
 
 ### [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet)
 
-- **⭐ 星标：** 7,455
+- **⭐ 星标：** 7,456
 - **语言：** TypeScript
 - **描述：** DSH 桌面宠物：一行命令装好即用的透明动画小桌宠，支持多开、大小位置随心配置；还内置 DIY 素材链，能用 AI 视频自造专属宠物
 - **标签：** `desktop`, `pet`, `animation`
@@ -110,7 +110,7 @@
 
 ### [netease-youdao/LobsterAI](https://github.com/netease-youdao/LobsterAI)
 
-- **⭐ 星标：** 7,026
+- **⭐ 星标：** 7,027
 - **语言：** TypeScript
 - **描述：** Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.
 - **标签：** `desktop`, `browser`, `mcp`
@@ -130,7 +130,7 @@
 
 ### [dsh-tauri/deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop)
 
-- **⭐ 星标：** 3,747
+- **⭐ 星标：** 3,748
 - **语言：** Rust
 - **描述：** DSH Tauri 桌面版 | Better DSH desktop, zero environment setup, preset plugins, Windows / macOS / Linux.
 - **标签：** `desktop`, `tauri`, `cross-platform`
@@ -170,7 +170,7 @@
 
 ### [WNLUO/dsh-mobile-plugin](https://github.com/WNLUO/dsh-mobile-plugin)
 
-- **⭐ 星标：** 1,152
+- **⭐ 星标：** 1,154
 - **语言：** JavaScript
 - **描述：** AI-HUB for DeepSeek Harness: iOS/Android client with mobile API (/api/mobile/v1), outbound relay tunnel, LAN pairing, headless host. 手机远程操控 DSH：看会话、发消息、点审批、管文件，无需公网 IP。
 - **标签：** `mobile`, `remote-control`, `dsh`
@@ -252,7 +252,7 @@
 
 - **⭐ 星标：** 363
 - **语言：** TypeScript
-- **描述：** 开源版锤子便签，复刻锤科美学，一键Docker私有化部署，支持skill调用，支持dsh plugin，支持���租户，一键生成公众号格式，支持导出便签为图片
+- **描述：** 开源版锤子便签，复刻锤科美学，一键Docker私有化部署，支持skill调用，支持dsh plugin，支持多租户，一键生成公众号格式，支持导出便签为图片
 - **标签：** `notes`, `self-hosted`, `export`
 - **推荐理由：** 私有美观的便签及图片导出应用
 
@@ -270,7 +270,7 @@
 
 ### [guzhou079-arch/deepseek-harness-android](https://github.com/guzhou079-arch/deepseek-harness-android)
 
-- **⭐ 星标：** 159
+- **⭐ 星标：** 160
 - **语言：** JavaScript
 - **描述：** 把 DeepSeek Harness 打包成能直接装的安卓 APK：不用 Termux、不用 root、不用配电脑，读屏/点按/虚拟屏/定时任务和整套技能都随包；它还能在手机上自己编译、打包、签名、发布。 Android APK for DeepSeek Harness — no Termux, no root, no PC. Screen control, virtual display, scheduled tasks and bundled skills out of the box; it builds, signs and releases itself on the phone.
 - **标签：** `android`, `mobile`, `desktop`
