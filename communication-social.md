@@ -10,7 +10,7 @@
 
 ### [yikart/AiToEarn](https://github.com/yikart/AiToEarn)
 
-- **⭐ Stars:** 31,223
+- **⭐ Stars:** 31,246
 - **Language:** TypeScript
 - **Description:** Let's use AI to Earn!
 - **Tags:** `social-media`, `auto-publish`, `automation`
@@ -20,7 +20,7 @@
 
 ### [Fei-Craft/DS-Bot](https://github.com/Fei-Craft/DS-Bot)
 
-- **⭐ Stars:** 11,056
+- **⭐ Stars:** 11,064
 - **Language:** JavaScript
 - **Description:** A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.
 - **Tags:** `Bots`, `Chat`, `Multi-Agent`
@@ -30,7 +30,7 @@
 
 ### [Devin-AXIS/iPolloWork](https://github.com/Devin-AXIS/iPolloWork)
 
-- **⭐ Stars:** 7,598
+- **⭐ Stars:** 7,602
 - **Language:** TypeScript
 - **Description:** An enterprise collaboration platform for people and multi-agent teams, built on the open-source DeepSeek Harness. Shared projects, plugins and Skills, integrated messaging, and editable code, documents, presentations, design, websites and video.
 - **Tags:** `Collaboration`, `Enterprise`, `Agents`
@@ -60,7 +60,7 @@
 
 ### [yyh-001/dsh-meme](https://github.com/yyh-001/dsh-meme)
 
-- **⭐ Stars:** 628
+- **⭐ Stars:** 629
 - **Language:** JavaScript
 - **Description:** DeepSeek Harness 表情包插件：输入框一键发图、文字 token 斗图、情绪主动发图、AI 自动学图，图库市场一键安装。 · Meme/sticker plugin for DeepSeek Harness: one-click picker in the composer, text-token memes, mood-driven sending, AI learns your images, marketplace packs.
 - **Tags:** `meme`, `chat`, `qq`

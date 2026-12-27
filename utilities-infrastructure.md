@@ -10,7 +10,7 @@
 
 ### [morluto/rea](https://github.com/morluto/rea)
 
-- **⭐ Stars:** 511,718
+- **⭐ Stars:** 511,917
 - **Language:** TypeScript
 - **Description:** Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - **Tags:** `reverse-engineering`, `developer-tools`, `security`
@@ -20,7 +20,7 @@
 
 ### [tw93/Mole](https://github.com/tw93/Mole)
 
-- **⭐ Stars:** 79,146
+- **⭐ Stars:** 79,163
 - **Language:** Shell
 - **Description:** 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.
 - **Tags:** `system-cleaner`, `cli`, `desktop`
@@ -40,7 +40,7 @@
 
 ### [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)
 
-- **⭐ Stars:** 27,148
+- **⭐ Stars:** 27,157
 - **Language:** JavaScript
 - **Description:** A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表
 - **Tags:** `directory`, `dsh`, `curated-list`
@@ -50,7 +50,7 @@
 
 ### [nocobase/nocobase](https://github.com/nocobase/nocobase)
 
-- **⭐ Stars:** 25,405
+- **⭐ Stars:** 25,409
 - **Language:** TypeScript
 - **Description:** NocoBase is the open-source foundation for building business software with AI.  With 30+ built-in enterprise capabilities including authentication, permissions, organization management, and approvals, coding agents ship faster and more reliably.
 - **Tags:** `low-code`, `internal-tools`, `workflow`
@@ -60,7 +60,7 @@
 
 ### [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge)
 
-- **⭐ Stars:** 22,199
+- **⭐ Stars:** 22,249
 - **Language:** JavaScript
 - **Description:** dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。
 - **Tags:** `Prompt Management`, `Backup`, `DSH`
@@ -70,7 +70,7 @@
 
 ### [mmparko/dsh-purge](https://github.com/mmparko/dsh-purge)
 
-- **⭐ Stars:** 7,555
+- **⭐ Stars:** 7,561
 - **Language:** JavaScript
 - **Description:** DeepSeek Harness 破甲 (mirror of YuJunZhiXue/dsh-purge) — 上游即将删库，此为本仓库全量镜像：含全部分支/73 个 tag/完整提交历史。原作者署名与二开要求见 README 署名章节。
 - **Tags:** `Archive`, `Mirror`, `Prompt Security`
@@ -80,7 +80,7 @@
 
 ### [liguobao/ds-harness-remote](https://github.com/liguobao/ds-harness-remote)
 
-- **⭐ Stars:** 5,234
+- **⭐ Stars:** 5,241
 - **Language:** TypeScript
 - **Description:** 基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)
 - **Tags:** `remote-access`, `p2p`, `infrastructure`
@@ -110,7 +110,7 @@
 
 ### [hashgraph-online/awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins)
 
-- **⭐ Stars:** 1,354
+- **⭐ Stars:** 1,357
 - **Language:** Python
 - **Description:** A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCodek DSH, Kimi and More. https://hol.org/plugins
 - **Tags:** `directory`, `ai-plugins`, `curated-list`
@@ -120,7 +120,7 @@
 
 ### [V1ki/dsh-plugin-subscriptions](https://github.com/V1ki/dsh-plugin-subscriptions)
 
-- **⭐ Stars:** 686
+- **⭐ Stars:** 687
 - **Language:** TypeScript
 - **Description:** Use ChatGPT (Codex), Claude, and Grok (X Premium) subscriptions as DeepSeek Harness LLM providers — OAuth login in the web UI, no API keys
 - **Tags:** `oauth`, `llm`, `providers`
@@ -168,6 +168,16 @@
 
 ---
 
+### [Dominic789654/awesome-deepseek-harness](https://github.com/Dominic789654/awesome-deepseek-harness)
+
+- **⭐ Stars:** 472
+- **Language:** Python
+- **Description:** A curated list of plugins, skills, MCP servers, patch/profile layers, orchestrators & UIs for DeepSeek Harness (DSH). Visualization · PPT · Coding · Agents · Loops (auto-research) and more. #dsh
+- **Tags:** `awesome-list`, `catalog`, `ecosystem`
+- **Why use it:** Curates DSH plugins, skills, MCPs, and UIs.
+
+---
+
 ### [polang233/dsh-plugin-index](https://github.com/polang233/dsh-plugin-index)
 
 - **⭐ Stars:** 472
@@ -175,16 +185,6 @@
 - **Description:** Open Plugin Market — Community plugin index for DeepSeek Harness (DSH).  照顾小开发者的插件索引、插件市场、开放插件市场
 - **Tags:** `marketplace`, `plugin-index`, `community`
 - **Why use it:** Provides an open community plugin marketplace index.
-
----
-
-### [Dominic789654/awesome-deepseek-harness](https://github.com/Dominic789654/awesome-deepseek-harness)
-
-- **⭐ Stars:** 471
-- **Language:** Python
-- **Description:** A curated list of plugins, skills, MCP servers, patch/profile layers, orchestrators & UIs for DeepSeek Harness (DSH). Visualization · PPT · Coding · Agents · Loops (auto-research) and more. #dsh
-- **Tags:** `awesome-list`, `catalog`, `ecosystem`
-- **Why use it:** Curates DSH plugins, skills, MCPs, and UIs.
 
 ---
 
@@ -202,7 +202,7 @@
 
 - **⭐ Stars:** 212
 - **Language:** HTML
-- **Description:** 🐋 DeepSeek Harness 插件总���录 · The catalog of DSH plugins：1958 个仓库 / 1819 个真插件（Skills · MCP · Tools · UI · Orchestration），中英文搜索、分类筛选、STAR 排序 → leenkcool.github.io
+- **Description:** 🐋 DeepSeek Harness 插件总目��� · The catalog of DSH plugins：1958 个仓库 / 1819 个真插件（Skills · MCP · Tools · UI · Orchestration），中英文搜索、分类筛选、STAR 排序 → leenkcool.github.io
 - **Tags:** `catalog`, `directory`, `ecosystem`
 - **Why use it:** Catalogs DSH plugins, skills, MCP tools, and UIs.
 
@@ -215,6 +215,16 @@
 - **Description:** Awesome DeepSeek Harness (DSH) Plugin
 - **Tags:** `directory`, `dsh`, `awesome-list`
 - **Why use it:** Public curated list of DSH plugins.
+
+---
+
+### [web-casa/Awesome-DeepSeek-Harness-Plugins](https://github.com/web-casa/Awesome-DeepSeek-Harness-Plugins)
+
+- **⭐ Stars:** 106
+- **Language:** JavaScript
+- **Description:** Awesome DSH Cordis Plugins — the official, auto-generated list of DeepSeek Harness Cordis plugins, curated by cordis.run 由 cordis.run 精选维��的 DeepSeek Harness Cordis 插件官方自动生成列表。
+- **Tags:** `catalog`, `cordis`, `plugins`
+- **Why use it:** Official auto-generated DSH Cordis plugin directory.
 
 ---
 
@@ -235,16 +245,6 @@
 - **Description:** 🐳 DeepSeek Harness 插件聚合社区 — 自动同步 dsh-plugin 生态 · 精选目录 · 每 4 小时自动维护 | Oh-My-DSH: a community-maintained catalog of DeepSeek Harness plugins, auto-synced from the dsh-plugin topic
 - **Tags:** `catalog`, `registry`, `dsh`
 - **Why use it:** Auto-maintained community plugin catalog.
-
----
-
-### [web-casa/Awesome-DeepSeek-Harness-Plugins](https://github.com/web-casa/Awesome-DeepSeek-Harness-Plugins)
-
-- **⭐ Stars:** 105
-- **Language:** JavaScript
-- **Description:** Awesome DSH Cordis Plugins — the official, auto-generated list of DeepSeek Harness Cordis plugins, curated by cordis.run 由 cordis.run 精选维护的 DeepSeek Harness Cordis 插件官方自动生成列表。
-- **Tags:** `catalog`, `cordis`, `plugins`
-- **Why use it:** Official auto-generated DSH Cordis plugin directory.
 
 ---
 
@@ -362,7 +362,7 @@
 
 - **⭐ Stars:** 8
 - **Language:** Unknown
-- **Description:** DSHA精选插件合集
+- **Description:** DSHA��选插件合集
 - **Tags:** `catalog`, `dsha`, `plugins`
 - **Why use it:** Curated collection of DSHA plugins.
 
