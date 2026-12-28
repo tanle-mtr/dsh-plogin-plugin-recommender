@@ -7,7 +7,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/tanle-mtr/dsh-plogin-plugin-recommender?style=social)](https://github.com/tanle-mtr/dsh-plogin-plugin-recommender/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/tanle-mtr/dsh-plogin-plugin-recommender/network/members)](https://github.com/tanle-mtr/dsh-plogin-plugin-recommender/network/members)
 [![GitHub last commit](https://img.shields.io/github/last-commit/tanle-mtr/dsh-plogin-plugin-recommender)](https://github.com/tanle-mtr/dsh-plogin-plugin-recommender/commits/main)
-[![License: MIT](https://img.shields.io/github/license/tanle-mtr/dsh-plogin-plugin-recommender)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/github/license/tanle-mtr/dsh-plogin-plugin-recommender)](LICENSE)
 
 ---
 
