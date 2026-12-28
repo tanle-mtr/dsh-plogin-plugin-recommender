@@ -10,7 +10,7 @@
 
 ### [superdesigndev/treg](https://github.com/superdesigndev/treg)
 
-- **⭐ 星标：** 11,340
+- **⭐ 星标：** 11,345
 - **语言：** Python
 - **描述：** OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn
 - **标签：** `MCP`, `Registry`, `Proxy`
@@ -30,7 +30,7 @@
 
 ### [Fanqi89/dsh-craft-anything](https://github.com/Fanqi89/dsh-craft-anything)
 
-- **⭐ 星标：** 610
+- **⭐ 星标：** 609
 - **语言：** JavaScript
 - **描述：** Craft Anything for DeepSeek Harness: mcp__craft__* MCP bridge to the local craft-anything CLI, with a clean-room/deep mode switch in the composer, a status page, a CLI runner and a SHA256-verified installer. 把 Craft Anything 接入 DSH 的插件。
 - **标签：** `mcp`, `bridge`, `cli`
@@ -62,7 +62,7 @@
 
 - **⭐ 星标：** 153
 - **语言：** TypeScript
-- **描述：** 管理 DeepSeek Harness 中��具与技能的暴露策略，支持按需检索与调用。Manage tool and skill exposure in DeepSeek Harness with on-demand discovery and invocation. 
+- **描述：** 管理 DeepSeek Harness 中工具与技能的暴露策略，支持按需检索与调用。Manage tool and skill exposure in DeepSeek Harness with on-demand discovery and invocation. 
 - **标签：** `mcp`, `tool-discovery`, `skills`
 - **推荐理由：** 管理 DSH 中工具与技能的动态暴露。
 
@@ -70,7 +70,7 @@
 
 ### [bruc3van/dsh-market-pro](https://github.com/bruc3van/dsh-market-pro)
 
-- **⭐ 星标：** 148
+- **⭐ 星标：** 152
 - **语言：** TypeScript
 - **描述：** DSH（DeepSeek Harness）AI 原生插件市场：30,000+ 核实插件、500 精选技能与 500 精选 MCP，内置 /market-pro AI 选型与安全审查。Agent-native DSH plugin market (plugins, skills & MCP) for DeepSeek Harness.
 - **标签：** `marketplace`, `mcp`, `safety`
