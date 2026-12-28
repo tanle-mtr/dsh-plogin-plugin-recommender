@@ -9,5 +9,5 @@
     "full": "node scripts/fetch-plugins.js && node scripts/categorize.js && node scripts/update-readme.js"
   },
   "keywords": ["dsh", "deepseek-harness", "plugin", "ai", "recommender"],
-  "license": "MIT"
+  "license": "SEE LICENSE IN LICENSE"
 }
