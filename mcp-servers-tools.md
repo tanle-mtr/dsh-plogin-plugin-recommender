@@ -10,7 +10,7 @@
 
 ### [superdesigndev/treg](https://github.com/superdesigndev/treg)
 
-- **⭐ Stars:** 11,682
+- **⭐ Stars:** 11,723
 - **Language:** Python
 - **Description:** OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn
 - **Tags:** `MCP`, `Registry`, `Proxy`
@@ -30,7 +30,7 @@
 
 ### [Fanqi89/dsh-craft-anything](https://github.com/Fanqi89/dsh-craft-anything)
 
-- **⭐ Stars:** 608
+- **⭐ Stars:** 611
 - **Language:** JavaScript
 - **Description:** Craft Anything for DeepSeek Harness: mcp__craft__* MCP bridge to the local craft-anything CLI, with a clean-room/deep mode switch in the composer, a status page, a CLI runner and a SHA256-verified installer. 把 Craft Anything 接入 DSH 的插件。
 - **Tags:** `mcp`, `bridge`, `cli`

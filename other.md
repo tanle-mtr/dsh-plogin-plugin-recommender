@@ -8,23 +8,23 @@
 
 ## Plugins
 
-### [codefastbuild2000/plugin-alliance-ampeg-svt-3-pro](https://github.com/codefastbuild2000/plugin-alliance-ampeg-svt-3-pro)
+### [putraev6283/plugin-alliance-brainworx-bx-console-neve-vxs](https://github.com/putraev6283/plugin-alliance-brainworx-bx-console-neve-vxs)
 
-- **⭐ Stars:** 492
+- **⭐ Stars:** 505
 - **Language:** Rust
-- **Description:** For bassists tracking rock and metal tones, Plugin Alliance Ampeg SVT 3 Pro emulates the classic tube bass amp and its driven EQ in a Windows plugin.
-- **Tags:** `audio`, `bass`, `amp-simulation`
-- **Why use it:** Classic tube bass amp tones for rock and metal.
+- **Description:** Processes and sums audio through virtual console channel strips and analog-modeled EQ and dynamics in the Windows plugin Brainworx bx Console Neve VXS.
+- **Tags:** `audio`, `mixing`, `console`
+- **Why use it:** Analog-modeled console processing for audio mixing.
 
 ---
 
-### [putraev6283/plugin-alliance-brainworx-bx-console-neve-vxs](https://github.com/putraev6283/plugin-alliance-brainworx-bx-console-neve-vxs)
+### [repogreybear1994/plugin-alliance-brainworx-bx-digital-v3](https://github.com/repogreybear1994/plugin-alliance-brainworx-bx-digital-v3)
 
-- **⭐ Stars:** 482
+- **⭐ Stars:** 501
 - **Language:** Rust
-- **Description:** Processes and sums audio through virtual console channel strips and analog-modeled EQ and dynamics in the Windows plugin Brainworx bx Console Neve VXS.
-- **Tags:** `audio`, `mixing`, `console-emulation`
-- **Why use it:** Analog-modeled console strips for audio mixing.
+- **Description:** For mixing engineers, Plugin Alliance Brainworx bx Digital V3 is the Windows plugin that splits a stereo master into M/S bands for tonal and stereo balance.
+- **Tags:** `audio`, `mastering`, `stereo`
+- **Why use it:** M/S processing for precise stereo mastering.
 
 ---
 
