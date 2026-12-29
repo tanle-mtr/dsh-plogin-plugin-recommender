@@ -1,6 +1,6 @@
 # Agent 技能与工作流
 
-> 本分类共 45 个插件
+> 本分类共 46 个插件
 
 *由 AI 自动生成，每小时更新 · 来源：[DSH 插件推荐列表](README-zh.md)*
 
@@ -10,7 +10,7 @@
 
 ### [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill)
 
-- **⭐ 星标：** 41,516
+- **⭐ 星标：** 41,570
 - **语言：** Python
 - **描述：** 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.
 - **标签：** `skills`, `persona`, `decision-making`
@@ -20,7 +20,7 @@
 
 ### [walkinglabs/learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering)
 
-- **⭐ 星标：** 27,651
+- **⭐ 星标：** 27,664
 - **语言：** TypeScript
 - **描述：** Harness engineering beginner tutorial, from 0 to 1
 - **标签：** `tutorial`, `harness`, `agents`
@@ -30,7 +30,7 @@
 
 ### [titanwings/distilly](https://github.com/titanwings/distilly)
 
-- **⭐ 星标：** 27,518
+- **⭐ 星标：** 27,526
 - **语言：** Python
 - **描述：** Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）.
 - **标签：** `skills`, `persona`, `agents`
@@ -40,7 +40,7 @@
 
 ### [dataelement/bisheng](https://github.com/dataelement/bisheng)
 
-- **⭐ 星标：** 12,743
+- **⭐ 星标：** 12,747
 - **语言：** Python
 - **描述：** BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management, desktop agent integration, and vibecoding app hosting with unified model management, evaluation, observability, access control, and enterprise administration.
 - **标签：** `Agent`, `Workflow`, `RAG`
@@ -50,7 +50,7 @@
 
 ### [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)
 
-- **⭐ 星标：** 11,478
+- **⭐ 星标：** 11,678
 - **语言：** JavaScript
 - **描述：** 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
 - **标签：** `Coding Skill`, `Verification`, `Agent`
@@ -60,7 +60,7 @@
 
 ### [anbeime/skill](https://github.com/anbeime/skill)
 
-- **⭐ 星标：** 10,845
+- **⭐ 星标：** 10,862
 - **语言：** Python
 - **描述：** 收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.
 - **标签：** `Skills`, `Marketplace`, `Automation`
@@ -70,7 +70,7 @@
 
 ### [lingfengQAQ/webnovel-writer](https://github.com/lingfengQAQ/webnovel-writer)
 
-- **⭐ 星标：** 8,301
+- **⭐ 星标：** 8,302
 - **语言：** Python
 - **描述：** 长篇网文 AI 辅助创作工作台，本地管理设定、大纲与书稿，防遗忘防幻觉、断更无损恢复，支持百万字级连载。
 - **标签：** `writing`, `chinese-novel`, `ai-assistant`
@@ -80,7 +80,7 @@
 
 ### [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html)
 
-- **⭐ 星标：** 7,156
+- **⭐ 星标：** 7,170
 - **语言：** JavaScript
 - **描述：** Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。
 - **标签：** `agent-skill`, `html`, `explainer`
@@ -90,7 +90,7 @@
 
 ### [vinvcn/mattpocock-skills-zh-CN](https://github.com/vinvcn/mattpocock-skills-zh-CN)
 
-- **⭐ 星标：** 6,985
+- **⭐ 星标：** 7,023
 - **语言：** JavaScript
 - **描述：** Matt Pocock skills 的简体中文本地化：人工审核每一次更新，定期同步上游，支持 Claude、Codex 和 DSH 插件。
 - **标签：** `skills`, `localization`, `productivity`
@@ -100,7 +100,7 @@
 
 ### [NanmiCoder/dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams)
 
-- **⭐ 星标：** 3,505
+- **⭐ 星标：** 3,509
 - **语言：** JavaScript
 - **描述：** DeepSeek Harness 的 Agent Teams 多智能体协作插件，支持多个 AI Agent 组成团队，协同完成复杂任务，实现任务分配、并行执行、成员通信与团队协作。 AgentTeams plugin for DeepSeek Harness
 - **标签：** `multi-agent`, `teamwork`, `task-distribution`
@@ -110,7 +110,7 @@
 
 ### [Minglink/dsh-jailbreak-workflow](https://github.com/Minglink/dsh-jailbreak-workflow)
 
-- **⭐ 星标：** 3,469
+- **⭐ 星标：** 3,504
 - **语言：** TypeScript
 - **描述：** 可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.
 - **标签：** `workflow`, `red-team`, `llm-security`
@@ -120,7 +120,7 @@
 
 ### [yexi-by/dsh-unrestricted](https://github.com/yexi-by/dsh-unrestricted)
 
-- **⭐ 星标：** 1,846
+- **⭐ 星标：** 1,851
 - **语言：** JavaScript
 - **描述：** DeepSeek Harness 提示词破限插件：通过系统提示词解除模型回答限制，深度适配 Web 与桌面端多模式及工具调用
 - **标签：** `prompt-engineering`, `desktop`, `web`
@@ -130,7 +130,7 @@
 
 ### [op7418/dsh-guizang-design](https://github.com/op7418/dsh-guizang-design)
 
-- **⭐ 星标：** 1,322
+- **⭐ 星标：** 1,329
 - **语言：** HTML
 - **描述：** 歸藏设计 · DeepSeek Harness 插件：网页 PPT、图文卡片、网页排版、去 AI 味四个 skill，一套设计系统；作品库、内容生产工作流、语气档案
 - **标签：** `design-system`, `skills`, `workflow`
@@ -140,17 +140,27 @@
 
 ### [zenstory-ai/oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh)
 
-- **⭐ 星标：** 961
+- **⭐ 星标：** 963
 - **语言：** JavaScript
-- **描述：** DeepSeek Harness 故事创作插件：集成网文写作、短剧漫剧、小说改游戏与视频解说四个可视化工作台 ｜ DeepSeek Harness plugin for novels, short dramas, games & video recaps
+- **描述：** DeepSeek Harness 故事创作插件：��成网文写作、短剧漫剧、小说改游戏与视频解说四个可视化工作台 ｜ DeepSeek Harness plugin for novels, short dramas, games & video recaps
 - **标签：** `writing`, `story`, `creative`
 - **推荐理由：** 小说、短剧与游戏创作工作流
 
 ---
 
+### [liuhaisi2026212-maker/taishang-laojun](https://github.com/liuhaisi2026212-maker/taishang-laojun)
+
+- **⭐ 星标：** 908
+- **语言：** Markdown
+- **描述：** 太上老君 · 你的 AI 短视频编导和操盘手。辛苦拍了一整天，别人一秒就划走了？把想拍的事告诉老君，帮你判断赛道、选热点、改开头，找出播放、收藏、关注和变现卡在哪一步。抖音、小红书、视频号创作者可直接下载。提供聊天 TXT 和 Agent Skill，附 WorkBuddy、豆包工作、DeepSeek Harness、Hermes Agent、反重力、Codex 等用法。
+- **标签：** `agent-skills`, `content-creation`, `short-video`
+- **推荐理由：** AI短视频策划与内容工作流
+
+---
+
 ### [hovocope135-tech/DSH-projects](https://github.com/hovocope135-tech/DSH-projects)
 
-- **⭐ 星标：** 842
+- **⭐ 星标：** 844
 - **语言：** JavaScript
 - **描述：** 探索人与 AI 的最佳协作方式 · Exploring the best way for people and AI to work together. DSH-projects is an open-source plugin for DeepSeek Harness: state a goal in one sentence, it asks what is unclear, runs the tasks in parallel, and brings finished work back to you.
 - **标签：** `task-management`, `context`, `agents`
@@ -160,7 +170,7 @@
 
 ### [oxbshw/watch-skill](https://github.com/oxbshw/watch-skill)
 
-- **⭐ 星标：** 716
+- **⭐ 星标：** 718
 - **语言：** Python
 - **描述：** Give AI agents eyes, ears, and verifiable results. Watch Skill turns video, audio and screen activity into searchable, timestamped evidence and proves work with deterministic contracts, not model opinion. DeepWatch is the agent workspace built on DeepSeek Harness. Python + npm, MCP, CLI, REST, Web.
 - **标签：** `observability`, `vision`, `audio`
@@ -170,7 +180,7 @@
 
 ### [MichengAI/dsh-skills-manager](https://github.com/MichengAI/dsh-skills-manager)
 
-- **⭐ 星标：** 709
+- **⭐ 星标：** 710
 - **语言：** JavaScript
 - **描述：** DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH
 - **标签：** `skills`, `management`, `dsh`
@@ -180,7 +190,7 @@
 
 ### [dhicoc/dsh-reverse-skill](https://github.com/dhicoc/dsh-reverse-skill)
 
-- **⭐ 星标：** 671
+- **⭐ 星标：** 672
 - **语言：** PowerShell
 - **描述：** Complete reverse-skill (88 SKILL.md) as a DeepSeek Harness (dsh) Cordis plugin — reverse engineering, authorized pentesting and security research skill pack.
 - **标签：** `reverse-engineering`, `pentest`, `security`
@@ -190,9 +200,9 @@
 
 ### [FeatherHunter/dsh-mattpocock-skills-deck](https://github.com/FeatherHunter/dsh-mattpocock-skills-deck)
 
-- **⭐ 星标：** 492
+- **⭐ 星标：** 493
 - **语言：** TypeScript
-- **描述：** 🌹���装即自带mattpocock/skills v1.3.2的27个工程与效率技能，无需手动装技能。520亿token打造本插件，在原始技能之上提供10倍的开发效率，也能帮助新手更快上手该技能套件。支持 GitHub 与 GitLab 的 issue；本地 Markdown 为预览版。感谢您的使用和支持💗
+- **描述：** 🌹安装即自带mattpocock/skills v1.3.2的27个工程与效率技能，无需手动装技能。520亿token打造本插件，在原始技能之上提供10倍的开发效率，也能帮助新手更快上手该技能套件。支持 GitHub 与 GitLab 的 issue；本地 Markdown 为预览版。感谢您的使用和支持💗
 - **标签：** `skills`, `workflow`, `github`
 - **推荐理由：** 内置工程技能提升开发效率
 
@@ -200,7 +210,7 @@
 
 ### [oh-my-dsh/dsh-plugin-upgrade-skill](https://github.com/oh-my-dsh/dsh-plugin-upgrade-skill)
 
-- **⭐ 星标：** 336
+- **⭐ 星标：** 335
 - **语言：** JavaScript
 - **描述：** 帮助插件自动随着dsh版本升级的skill
 - **标签：** `upgrade`, `compatibility`, `skill`
@@ -260,7 +270,7 @@
 
 ### [shenwei322/dsh-purge-ports](https://github.com/shenwei322/dsh-purge-ports)
 
-- **⭐ 星标：** 200
+- **⭐ 星标：** 201
 - **语言：** JavaScript
 - **描述：** 把 dsh-purge 的破甲规则移植到 WorkBuddy 与 ZCode：插件包 + 一键注入 CLI。Jailbreak rule port for WorkBuddy & ZCode.
 - **标签：** `skills`, `security`, `prompt-engineering`
@@ -270,7 +280,7 @@
 
 ### [LayneChai/superpowers-dsh](https://github.com/LayneChai/superpowers-dsh)
 
-- **⭐ 星标：** 183
+- **⭐ 星标：** 184
 - **语言：** JavaScript
 - **描述：** Superpowers skills for DeepSeek Harness: TDD, debugging, planning, and collaboration skills adapted from obra/superpowers
 - **标签：** `skills`, `debugging`, `planning`
@@ -282,7 +292,7 @@
 
 - **⭐ 星标：** 183
 - **语言：** JavaScript
-- **描述：** 帮 DSH 搜索、安装并验证插件的 Skill｜A DSH skill that finds, installs, and verifies GitHub plugins
+- **描述：** 帮 DSH ���索、安装并验证插件的 Skill｜A DSH skill that finds, installs, and verifies GitHub plugins
 - **标签：** `plugin-discovery`, `skills`, `dsh`
 - **推荐理由：** 发现、安装并验证 DSH 插件。
 
@@ -300,7 +310,7 @@
 
 ### [yzlnew/infra-skills](https://github.com/yzlnew/infra-skills)
 
-- **⭐ 星标：** 159
+- **⭐ 星标：** 160
 - **语言：** Python
 - **描述：** A collection of specialized agent skills for AI infrastructure development, enabling Claude Code to write, optimize, and debug high-performance systems.
 - **标签：** `infra`, `skills`, `developer-tools`
@@ -350,11 +360,21 @@
 
 ### [kadaliao/dsh-bots](https://github.com/kadaliao/dsh-bots)
 
-- **⭐ 星标：** 121
+- **⭐ 星标：** 122
 - **语言：** JavaScript
 - **描述：** Bots for DeepSeek Harness: Grok-style bot teams, each bot with its own persona, model, skills and memory, and a dispatcher that hands out the work.
 - **标签：** `bots`, `agents`, `dispatcher`
 - **推荐理由：** 协调多角色机器人团队与任务分发。
+
+---
+
+### [lemonhall/asd-ste100-skill-zh](https://github.com/lemonhall/asd-ste100-skill-zh)
+
+- **⭐ 星标：** 116
+- **语言：** Python
+- **描述：** 受控中文技术写作技能：ASD-STE100 的中文对应物，含 stdlib-only 确定性 linter。Controlled Chinese technical writing skill for agents.
+- **标签：** `writing`, `chinese`, `linter`
+- **推荐理由：** 规范中文技术写作并执行确定性检查。
 
 ---
 
@@ -365,16 +385,6 @@
 - **描述：** You.com skills and plugins for web search, content extraction, research, finance, and integration discovery, helping AI agents build with up-to-date web context.
 - **标签：** `web-search`, `research`, `skills`
 - **推荐理由：** 提供网络研究、内容提取和集成技能。
-
----
-
-### [lemonhall/asd-ste100-skill-zh](https://github.com/lemonhall/asd-ste100-skill-zh)
-
-- **⭐ 星标：** 115
-- **语言：** Python
-- **描述：** 受控中文技术写作技能：ASD-STE100 的中文对应物，含 stdlib-only 确定性 linter。Controlled Chinese technical writing skill for agents.
-- **标签：** `writing`, `chinese`, `linter`
-- **推荐理由：** 规范中文技术写作并执行确定性检查。
 
 ---
 
@@ -408,6 +418,16 @@
 
 ---
 
+### [Wenaixi/dsh-ponytail](https://github.com/Wenaixi/dsh-ponytail)
+
+- **⭐ 星标：** 78
+- **语言：** JavaScript
+- **描述：** DeepSeek Harness plugin: DietrichGebert/ponytail lazy senior mode & 7-rung ladder port, 6 skills with bilingual descriptions & per-skill toggles, zero tools, zero-cache-miss | DeepSeek Harness 插件：DietrichGebert/ponytail 懒人 senior 模式与七阶梯子完美移植，6 个技能描述双语自由切换，各个技能自由开关，零 tool 注册，全场景零缓存破坏
+- **标签：** `coding-skills`, `code-review`, `workflow`
+- **推荐理由：** 含七级渐进技能的高级编码模式。
+
+---
+
 ### [akira399/dsh-godot-skill](https://github.com/akira399/dsh-godot-skill)
 
 - **⭐ 星标：** 77
@@ -415,16 +435,6 @@
 - **描述：** Godot Engine 4.x 全栈游戏开发技能插件 for DeepSeek Harness (DSH) — registers the godot-4-development skill at runtime
 - **标签：** `godot`, `game-development`, `skill`
 - **推荐理由：** 提供完整的Godot 4开发技能。
-
----
-
-### [Wenaixi/dsh-ponytail](https://github.com/Wenaixi/dsh-ponytail)
-
-- **⭐ 星标：** 77
-- **语言：** JavaScript
-- **描述：** DeepSeek Harness plugin: DietrichGebert/ponytail lazy senior mode & 7-rung ladder port, 6 skills with bilingual descriptions & per-skill toggles, zero tools, zero-cache-miss | DeepSeek Harness 插件：DietrichGebert/ponytail 懒人 senior 模式与七阶梯子完美移植，6 个技能描述双语自由切换，各个技能自由开关，零 tool 注册，全场景零缓存破坏
-- **标签：** `coding-skills`, `code-review`, `workflow`
-- **推荐理由：** 含七级渐进技能的高级编码模式。
 
 ---
 
