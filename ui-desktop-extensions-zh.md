@@ -10,9 +10,9 @@
 
 ### [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)
 
-- **⭐ 星标：** 102,996
+- **⭐ 星标：** 103,034
 - **语言：** JavaScript
-- **描述：** 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / ��口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择
+- **描述：** 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，���账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择
 - **标签：** `desktop`, `llm-gateway`, `local-ai`
 - **推荐理由：** 用于路由多种模型的桌面 AI 网关
 
@@ -20,7 +20,7 @@
 
 ### [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)
 
-- **⭐ 星标：** 47,057
+- **⭐ 星标：** 47,064
 - **语言：** TypeScript
 - **描述：** A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!
 - **标签：** `resume`, `web-app`, `privacy`
@@ -30,7 +30,7 @@
 
 ### [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop)
 
-- **⭐ 星标：** 38,358
+- **⭐ 星标：** 38,364
 - **语言：** TypeScript
 - **描述：** 为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。
 - **标签：** `desktop`, `dsh`, `plugins`
@@ -40,7 +40,7 @@
 
 ### [dataelement/dsh-desktop](https://github.com/dataelement/dsh-desktop)
 
-- **⭐ 星标：** 19,300
+- **⭐ 星标：** 19,234
 - **语言：** JavaScript
 - **描述：** DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版
 - **标签：** `Desktop`, `Harness`, `UI`
@@ -50,7 +50,7 @@
 
 ### [YishenTu/claudian](https://github.com/YishenTu/claudian)
 
-- **⭐ 星标：** 16,423
+- **⭐ 星标：** 16,424
 - **语言：** TypeScript
 - **描述：** An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.
 - **标签：** `Obsidian`, `IDE`, `Coding Agent`
@@ -60,7 +60,7 @@
 
 ### [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market)
 
-- **⭐ 星标：** 15,723
+- **⭐ 星标：** 15,725
 - **语言：** TypeScript
 - **描述：** The plugin market inside DeepSeek Harness — browse, search, one-click install · DSH 可视化插件市场
 - **标签：** `Marketplace`, `Plugin`, `DSH`
@@ -70,7 +70,7 @@
 
 ### [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)
 
-- **⭐ 星标：** 15,088
+- **⭐ 星标：** 15,096
 - **语言：** C++
 - **描述：** A lightweight, cross-platform remote desktop software with support for Web Client access
 - **标签：** `Remote Desktop`, `Web`, `Streaming`
@@ -90,7 +90,7 @@
 
 ### [MeteorNOX/DeepSeek-Balance-Whale-Widget](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget)
 
-- **⭐ 星标：** 7,794
+- **⭐ 星标：** 7,796
 - **语言：** JavaScript
 - **描述：** DeepSeek Harness（DSH）一只住在 DSH 界面右下角的小鲸鱼娘，帮你盯着DeepSeek账户余额。QQ弹弹，支持拖拽吸附、左吸附翻转、数字滚动动画，随界面自动启用，建议直接喊来你的dsh安装
 - **标签：** `Widget`, `Desktop`, `Balance`
@@ -100,7 +100,7 @@
 
 ### [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet)
 
-- **⭐ 星标：** 7,496
+- **⭐ 星标：** 7,499
 - **语言：** TypeScript
 - **描述：** DSH 桌面宠物：一行命令装好即用的透明动画小桌宠，支持多开、大小位置随心配置；还内置 DIY 素材链，能用 AI 视频自造专属宠物
 - **标签：** `desktop`, `pet`, `animation`
@@ -110,7 +110,7 @@
 
 ### [netease-youdao/LobsterAI](https://github.com/netease-youdao/LobsterAI)
 
-- **⭐ 星标：** 7,053
+- **⭐ 星标：** 7,056
 - **语言：** TypeScript
 - **描述：** Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.
 - **标签：** `desktop`, `browser`, `mcp`
@@ -130,7 +130,7 @@
 
 ### [dsh-tauri/deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop)
 
-- **⭐ 星标：** 3,757
+- **⭐ 星标：** 3,758
 - **语言：** Rust
 - **描述：** DSH Tauri 桌面版 | Better DSH desktop, zero environment setup, preset plugins, Windows / macOS / Linux.
 - **标签：** `desktop`, `tauri`, `cross-platform`
@@ -140,7 +140,7 @@
 
 ### [liangmianya/dsh-synapse](https://github.com/liangmianya/dsh-synapse)
 
-- **⭐ 星标：** 1,446
+- **⭐ 星标：** 1,447
 - **语言：** JavaScript
 - **描述：** A visual, non-linear conversation workspace plugin for DeepSeek Harness ; A canvas-based session explorer and branching workspace for DeepSeek Harness.
 - **标签：** `canvas`, `conversation`, `branching`
@@ -150,7 +150,7 @@
 
 ### [omdsh-dev/dsh-genui](https://github.com/omdsh-dev/dsh-genui)
 
-- **⭐ 星标：** 1,205
+- **⭐ 星标：** 1,206
 - **语言：** TypeScript
 - **描述：** GenUI for DeepSeek Harness: interactive UI components rendered inline in assistant replies via the dsh-ui fence — layout, charts, plots, forms, quizzes, mermaid, 3D scenes, and an action event loop back to the model. Ships the fence-teaching host plugin, the browser renderer (client half), and the genui skill.
 - **标签：** `genui`, `charts`, `forms`
@@ -170,7 +170,7 @@
 
 ### [WNLUO/dsh-mobile-plugin](https://github.com/WNLUO/dsh-mobile-plugin)
 
-- **⭐ 星标：** 1,180
+- **⭐ 星标：** 1,181
 - **语言：** JavaScript
 - **描述：** AI-HUB for DeepSeek Harness: iOS/Android client with mobile API (/api/mobile/v1), outbound relay tunnel, LAN pairing, headless host. 手机远程操控 DSH：看会话、发消息、点审批、管文件，无需公网 IP。
 - **标签：** `mobile`, `remote-control`, `dsh`
@@ -210,7 +210,7 @@
 
 ### [dream-num/dsh-univer-office](https://github.com/dream-num/dsh-univer-office)
 
-- **⭐ 星标：** 827
+- **⭐ 星标：** 828
 - **语言：** TypeScript
 - **描述：** Give DeepSeek Harness a real office environment.  Univer Office Plugin brings spreadsheets, docs, slides, canvases, relational tables, and more into one runtime — with connected data, validation, versioned changes, and isolated worktrees for multi-agent collaboration.
 - **标签：** `office`, `spreadsheets`, `documents`
@@ -230,7 +230,7 @@
 
 ### [wycocoyu/agy-context-dashboard](https://github.com/wycocoyu/agy-context-dashboard)
 
-- **⭐ 星标：** 530
+- **⭐ 星标：** 532
 - **语言：** JavaScript
 - **描述：** Google Antigravity (agy) plugin for context window、token usage、cache hit rate、quota dashboard、and UI localization
 - **标签：** `dashboard`, `quota`, `ui`
@@ -240,7 +240,7 @@
 
 ### [techflag/workdsh](https://github.com/techflag/workdsh)
 
-- **⭐ 星标：** 385
+- **⭐ 星标：** 386
 - **语言：** TypeScript
 - **描述：** A WorkBuddy-style desktop workspace powered by the DSH plugin ecosystem. WorkDSH manages projects, assets, experts, skills and connectors locally on desktop. All features are extensible via DeepSeek Harness plugins. Local-first, open ecosystem.
 - **标签：** `desktop`, `workbench`, `workflows`
@@ -252,7 +252,7 @@
 
 - **⭐ 星标：** 365
 - **语言：** TypeScript
-- **描述：** 开源版锤子便签，复刻锤科美学，一键Docker私有化部署，支持skill调用，支持dsh plugin，支持多租户，一键生成公众号格式，支持导出便签为图片
+- **描述：** 开源版锤子便��，复刻锤科美学，一键Docker私有化部署，支持skill调用，支持dsh plugin，支持多租户，一键生成公众号格式，支持导出便签为图片
 - **标签：** `notes`, `self-hosted`, `export`
 - **推荐理由：** 私有美观的便签及图片导出应用
 
@@ -318,6 +318,16 @@
 
 ---
 
+### [Ansellwan/DeepSeekHarness-Session-Delete](https://github.com/Ansellwan/DeepSeekHarness-Session-Delete)
+
+- **⭐ 星标：** 13
+- **语言：** JavaScript
+- **描述：** 为 DeepSeek Harness 侧栏补上官方缺失的「删除会话」，并在底部提供「清理分组」批量面板：运行中置灰、二次确认、注册表与磁盘真删除。 Delete-session action + workspace cleanup panel for the DeepSeek Harness sidebar.
+- **标签：** `session-management`, `sidebar`, `cleanup`
+- **推荐理由：** 增加会话删除与批量清理
+
+---
+
 ### [HaoyanZhang123/dsh-plugin-control-your-development](https://github.com/HaoyanZhang123/dsh-plugin-control-your-development)
 
 - **⭐ 星标：** 13
@@ -325,16 +335,6 @@
 - **描述：** Threadline（脉络）—— 通过交互式关系图与时间轴，直观呈现工作区文件之间的关联及其修改历史 | Threadline for DSH — Visualize workspace file relationships and modification history through interactive graphs and timelines.
 - **标签：** `visualization`, `workspace`, `timeline`
 - **推荐理由：** 可视化工作区文件关系与历史
-
----
-
-### [Ansellwan/DeepSeekHarness-Session-Delete](https://github.com/Ansellwan/DeepSeekHarness-Session-Delete)
-
-- **⭐ 星标：** 12
-- **语言：** JavaScript
-- **描述：** 为 DeepSeek Harness 侧栏补上官方缺失的「删除会话」，并在底部提供「清理分组」批量面板：运行中置灰、二次确认、注册表与磁盘真删除。 Delete-session action + workspace cleanup panel for the DeepSeek Harness sidebar.
-- **标签：** `session-management`, `sidebar`, `cleanup`
-- **推荐理由：** 增加会话删除与批量清理
 
 ---
 
