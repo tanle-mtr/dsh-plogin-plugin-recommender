@@ -10,31 +10,31 @@
 
 ### [putraev6283/plugin-alliance-brainworx-bx-console-neve-vxs](https://github.com/putraev6283/plugin-alliance-brainworx-bx-console-neve-vxs)
 
-- **⭐ Stars:** 581
+- **⭐ Stars:** 586
 - **Language:** Rust
 - **Description:** Processes and sums audio through virtual console channel strips and analog-modeled EQ and dynamics in the Windows plugin Brainworx bx Console Neve VXS.
 - **Tags:** `audio-plugin`, `mixing`, `eq`
-- **Why use it:** Provides analog channel-strip mixing tools.
-
----
-
-### [repogreybear1994/plugin-alliance-brainworx-bx-digital-v3](https://github.com/repogreybear1994/plugin-alliance-brainworx-bx-digital-v3)
-
-- **⭐ Stars:** 575
-- **Language:** Rust
-- **Description:** For mixing engineers, Plugin Alliance Brainworx bx Digital V3 is the Windows plugin that splits a stereo master into M/S bands for tonal and stereo balance.
-- **Tags:** `audio-plugin`, `mastering`, `stereo`
-- **Why use it:** Offers precise M/S tonal and stereo control.
+- **Why use it:** Windows audio plugin for channel processing.
 
 ---
 
 ### [Labs-pro/plugin-alliance-brainworx-bx-console-ssl-4000-g](https://github.com/Labs-pro/plugin-alliance-brainworx-bx-console-ssl-4000-g)
 
-- **⭐ Stars:** 573
+- **⭐ Stars:** 578
 - **Language:** Rust
 - **Description:** Brainworx bx Console SSL 4000 G is an audio plugin that emulates the SSL 4000 G mixing console's channel strip for tracking and mixing sessions.
-- **Tags:** `audio-plugin`, `mixing`, `console`
-- **Why use it:** Emulates a classic SSL console channel strip.
+- **Tags:** `audio-plugin`, `mixing`, `channel-strip`
+- **Why use it:** SSL console-style channel strip for mixing.
+
+---
+
+### [repogreybear1994/plugin-alliance-brainworx-bx-digital-v3](https://github.com/repogreybear1994/plugin-alliance-brainworx-bx-digital-v3)
+
+- **⭐ Stars:** 577
+- **Language:** Rust
+- **Description:** For mixing engineers, Plugin Alliance Brainworx bx Digital V3 is the Windows plugin that splits a stereo master into M/S bands for tonal and stereo balance.
+- **Tags:** `audio-plugin`, `mastering`, `stereo`
+- **Why use it:** M/S mastering and stereo balance processor.
 
 ---
 
