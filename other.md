@@ -10,31 +10,31 @@
 
 ### [putraev6283/plugin-alliance-brainworx-bx-console-neve-vxs](https://github.com/putraev6283/plugin-alliance-brainworx-bx-console-neve-vxs)
 
-- **⭐ Stars:** 600
+- **⭐ Stars:** 635
 - **Language:** Rust
 - **Description:** Processes and sums audio through virtual console channel strips and analog-modeled EQ and dynamics in the Windows plugin Brainworx bx Console Neve VXS.
-- **Tags:** `audio`, `mixing`, `console`
-- **Why use it:** Emulates Neve console channels for mixing
+- **Tags:** `audio-plugin`, `mixing`, `console`
+- **Why use it:** Provides analog console channel strip processing.
 
 ---
 
 ### [Labs-pro/plugin-alliance-brainworx-bx-console-ssl-4000-g](https://github.com/Labs-pro/plugin-alliance-brainworx-bx-console-ssl-4000-g)
 
-- **⭐ Stars:** 599
+- **⭐ Stars:** 628
 - **Language:** Rust
 - **Description:** Brainworx bx Console SSL 4000 G is an audio plugin that emulates the SSL 4000 G mixing console's channel strip for tracking and mixing sessions.
-- **Tags:** `audio`, `mixing`, `console`
-- **Why use it:** Emulates SSL 4000 G mixing console strips
+- **Tags:** `audio-plugin`, `mixing`, `ssl`
+- **Why use it:** Emulates an SSL channel strip for mixing and tracking.
 
 ---
 
 ### [repogreybear1994/plugin-alliance-brainworx-bx-digital-v3](https://github.com/repogreybear1994/plugin-alliance-brainworx-bx-digital-v3)
 
-- **⭐ Stars:** 588
+- **⭐ Stars:** 623
 - **Language:** Rust
 - **Description:** For mixing engineers, Plugin Alliance Brainworx bx Digital V3 is the Windows plugin that splits a stereo master into M/S bands for tonal and stereo balance.
-- **Tags:** `audio`, `mastering`, `stereo`
-- **Why use it:** Provides M/S mastering and stereo balance tools
+- **Tags:** `audio-plugin`, `mastering`, `stereo`
+- **Why use it:** Offers M/S mastering EQ and stereo control.
 
 ---
 
