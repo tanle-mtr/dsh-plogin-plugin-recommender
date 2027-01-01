@@ -10,31 +10,31 @@
 
 ### [putraev6283/plugin-alliance-brainworx-bx-console-neve-vxs](https://github.com/putraev6283/plugin-alliance-brainworx-bx-console-neve-vxs)
 
-- **⭐ 星标：** 586
+- **⭐ 星标：** 600
 - **语言：** Rust
 - **描述：** Processes and sums audio through virtual console channel strips and analog-modeled EQ and dynamics in the Windows plugin Brainworx bx Console Neve VXS.
-- **标签：** `audio`, `mixing`, `eq`
-- **推荐理由：** 提供模拟控制台均衡与动态处理。
+- **标签：** `audio`, `mixing`, `console`
+- **推荐理由：** 模拟 Neve 通道调音台进行混音
 
 ---
 
 ### [Labs-pro/plugin-alliance-brainworx-bx-console-ssl-4000-g](https://github.com/Labs-pro/plugin-alliance-brainworx-bx-console-ssl-4000-g)
 
-- **⭐ 星标：** 578
+- **⭐ 星标：** 599
 - **语言：** Rust
 - **描述：** Brainworx bx Console SSL 4000 G is an audio plugin that emulates the SSL 4000 G mixing console's channel strip for tracking and mixing sessions.
-- **标签：** `audio`, `channel-strip`, `mixing`
-- **推荐理由：** 模拟SSL 4000 G频道条用于混音。
+- **标签：** `audio`, `mixing`, `console`
+- **推荐理由：** 模拟 SSL 4000 G 调音台通道
 
 ---
 
 ### [repogreybear1994/plugin-alliance-brainworx-bx-digital-v3](https://github.com/repogreybear1994/plugin-alliance-brainworx-bx-digital-v3)
 
-- **⭐ 星标：** 577
+- **⭐ 星标：** 588
 - **语言：** Rust
 - **描述：** For mixing engineers, Plugin Alliance Brainworx bx Digital V3 is the Windows plugin that splits a stereo master into M/S bands for tonal and stereo balance.
 - **标签：** `audio`, `mastering`, `stereo`
-- **推荐理由：** 提供中侧母带处理与立体声平衡控制。
+- **推荐理由：** 提供立体声分离与母带平衡工具
 
 ---
 
