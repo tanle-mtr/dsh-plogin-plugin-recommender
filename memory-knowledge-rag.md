@@ -10,7 +10,7 @@
 
 ### [volcengine/OpenViking](https://github.com/volcengine/OpenViking)
 
-- **⭐ Stars:** 44,374
+- **⭐ Stars:** 44,386
 - **Language:** Python
 - **Description:** Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.
 - **Tags:** `memory`, `rag`, `context`
@@ -20,7 +20,7 @@
 
 ### [Tencent/WeKnora](https://github.com/Tencent/WeKnora)
 
-- **⭐ Stars:** 40,757
+- **⭐ Stars:** 40,769
 - **Language:** Go
 - **Description:** Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.
 - **Tags:** `knowledge-base`, `rag`, `documents`
@@ -30,7 +30,7 @@
 
 ### [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)
 
-- **⭐ Stars:** 31,238
+- **⭐ Stars:** 31,253
 - **Language:** TypeScript
 - **Description:** #1 Persistent memory for AI coding agents based on real-world benchmarks
 - **Tags:** `memory`, `coding-agent`, `persistence`
@@ -40,7 +40,7 @@
 
 ### [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS)
 
-- **⭐ Stars:** 14,250
+- **⭐ Stars:** 14,253
 - **Language:** Python
 - **Description:** Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, OpenClaw, Hermes, and DeepSeek Harness.
 - **Tags:** `Memory`, `Agent`, `Local-First`
@@ -50,7 +50,7 @@
 
 ### [MemTensor/MemOS](https://github.com/MemTensor/MemOS)
 
-- **⭐ Stars:** 12,747
+- **⭐ Stars:** 12,748
 - **Language:** TypeScript
 - **Description:** Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support.
 - **Tags:** `Memory`, `Retrieval`, `Long-Term`
@@ -60,7 +60,7 @@
 
 ### [plastic-labs/honcho](https://github.com/plastic-labs/honcho)
 
-- **⭐ Stars:** 8,672
+- **⭐ Stars:** 8,673
 - **Language:** Python
 - **Description:**  Memory library for building stateful agents
 - **Tags:** `Memory`, `RAG`, `Agent`
@@ -80,9 +80,9 @@
 
 ### [Awesome-AI-Pedia/Awesome-AI-Pedia](https://github.com/Awesome-AI-Pedia/Awesome-AI-Pedia)
 
-- **⭐ Stars:** 836
+- **⭐ Stars:** 837
 - **Language:** Python
-- **Description:** 🔥🔥🔥AI skills大全 mcp ai知识库 Agent 全维度 AI 资源百科，DSH插件 收录大模型、���能 Agent、RAG 检索增强、多模态、MLOps、AI 应用工具、AI面试集、Vibe coding 大全、零基础学习路线，持续更新前沿 AI 开源项目，开发者一站式 AI 导航库
+- **Description:** 🔥🔥🔥AI skills大全 mcp ai知识库 Agent 全维度 AI 资源百科，DSH插件 收录大模型、智能 Agent、RAG 检索增强、多模态、MLOps、AI 应用工具、AI面试集、Vibe coding 大全、零基础学习路线，持续更新前沿 AI 开源项目，开发者一站式 AI 导航库
 - **Tags:** `knowledge`, `ai`, `curated-list`
 - **Why use it:** Curates a searchable AI knowledge library.
 

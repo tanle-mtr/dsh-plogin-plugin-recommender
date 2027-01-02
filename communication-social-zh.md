@@ -10,7 +10,7 @@
 
 ### [yikart/AiToEarn](https://github.com/yikart/AiToEarn)
 
-- **⭐ 星标：** 31,509
+- **⭐ 星标：** 31,519
 - **语言：** TypeScript
 - **描述：** Let's use AI to Earn!
 - **标签：** `social-media`, `auto-publish`, `automation`
@@ -20,7 +20,7 @@
 
 ### [Fei-Craft/DS-Bot](https://github.com/Fei-Craft/DS-Bot)
 
-- **⭐ 星标：** 11,263
+- **⭐ 星标：** 11,270
 - **语言：** JavaScript
 - **描述：** A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.
 - **标签：** `Bots`, `Chat`, `Multi-Agent`
@@ -50,7 +50,7 @@
 
 ### [BotHarness/DeepSeekBot](https://github.com/BotHarness/DeepSeekBot)
 
-- **⭐ 星标：** 1,150
+- **⭐ 星标：** 1,151
 - **语言：** TypeScript
 - **描述：** Open-source GrokBot alternative built on DeepSeek Harness. Build your personal bot team: multiple personal agents with persistent memory, identities and permissions, extensible through DSH plugins.｜基于 DeepSeek Harness 的开源 GrokBot 平替：有长期记忆的个人 AI Bot 团队，支持多 Bot 协作、身份权限与插件生态扩展。MIT.
 - **标签：** `bot`, `discord`, `feishu`
@@ -60,7 +60,7 @@
 
 ### [yyh-001/dsh-meme](https://github.com/yyh-001/dsh-meme)
 
-- **⭐ 星标：** 639
+- **⭐ 星标：** 641
 - **语言：** JavaScript
 - **描述：** DeepSeek Harness 表情包插件：输入框一键发图、文字 token 斗图、情绪主动发图、AI 自动学图，图库市场一键安装。 · Meme/sticker plugin for DeepSeek Harness: one-click picker in the composer, text-token memes, mood-driven sending, AI learns your images, marketplace packs.
 - **标签：** `meme`, `chat`, `qq`
@@ -70,7 +70,7 @@
 
 ### [QuestMeet/questmeet-skill](https://github.com/QuestMeet/questmeet-skill)
 
-- **⭐ 星标：** 422
+- **⭐ 星标：** 425
 - **语言：** Python
 - **描述：** This Skill lets your AI agent connect you with the right people or their bots (mostly closed-source) in the opportunity network.
 - **标签：** `networking`, `agent-skills`, `social`
