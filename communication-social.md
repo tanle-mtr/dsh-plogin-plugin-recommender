@@ -10,7 +10,7 @@
 
 ### [yikart/AiToEarn](https://github.com/yikart/AiToEarn)
 
-- **⭐ Stars:** 31,494
+- **⭐ Stars:** 31,498
 - **Language:** TypeScript
 - **Description:** Let's use AI to Earn!
 - **Tags:** `social-media`, `auto-publish`, `automation`
@@ -20,7 +20,7 @@
 
 ### [Fei-Craft/DS-Bot](https://github.com/Fei-Craft/DS-Bot)
 
-- **⭐ Stars:** 11,254
+- **⭐ Stars:** 11,260
 - **Language:** JavaScript
 - **Description:** A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.
 - **Tags:** `Bots`, `Chat`, `Multi-Agent`
@@ -70,7 +70,7 @@
 
 ### [QuestMeet/questmeet-skill](https://github.com/QuestMeet/questmeet-skill)
 
-- **⭐ Stars:** 421
+- **⭐ Stars:** 422
 - **Language:** Python
 - **Description:** This Skill lets your AI agent connect you with the right people or their bots (mostly closed-source) in the opportunity network.
 - **Tags:** `networking`, `agent-skills`, `social`
